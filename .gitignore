@@ -1,0 +1,167 @@
+
+# Secrets
+.env
+.env.*
+
+# Python environments
+.venv/
+venv/
+env/
+myenv/
+tensorflow_venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and cache
+logs/
+*.log
+.cache/
+temp/
+tmp/
+
+# Vector indexes
+faiss_index/
+faiss_index_multimodal/
+
+# Generated files
+extracted_images/
+reference_images/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Local testing datasets
+/data/testing_data_real/
+
+# Model training outputs
+*.weights.h5
+
+# Local databases
+*.db
+
+
+# Local datasets - do not upload
+/data/real_world_finetune/
+/data/testing_data_real/
+
+# Local databases and diagnostic output
+*.db
+diagnostic_result.json
+
+# Model weights and training checkpoints
+*.pth
+*.pt
+*.h5
+*.weights.h5
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local generated files
+.DS_Store
+
+# Local datasets and image reference database
+/data/real_world_finetune/
+/data/testing_data_real/
+/data/image_reference_index/
+
+# Generated multilingual vector database
+/data/multilingual/
+
+# Model weights
+*.pth
+*.pt
+*.h5
+*.weights.h5
+
+# Local databases and diagnostic output
+*.db
+diagnostic_result.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Training datasets
+/data/Balanced_Dataset/
+/data/real_world_finetune/
+/data/testing_data_real/
+
+# Generated image reference database
+/data/image_reference_index/
+
+# Generated vector databases and caches
+/data/multilingual/
+/data/faiss_multimodal/
+
+# Farmer-uploaded images (privacy)
+data/farmer_uploads/
+
+# Generated image compilation PDFs
+/data/all_images_by_disease.pdf
+/data/all_images_by_similarity.pdf
+
+# Model weights
+*.pth
+*.pt
+*.h5
+*.weights.h5
+
+# Local diagnostic output
+diagnostic_result.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+
+# Trained CNN model files
+*.keras
+*.h5
+*.weights.h5

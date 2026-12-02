@@ -1,0 +1,16 @@
+actual,predicted,count
+Early Blight,Late Blight,557
+Late Blight,Early Blight,447
+Late Blight,Healthy,122
+Early Blight,Healthy,69
+Late Blight,Dry Rot,16
+Healthy,Late Blight,8
+Late Blight,Blackleg,8
+Early Blight,Blackleg,6
+Early Blight,Pink Rot,6
+Late Blight,Black Scurf,4
+Late Blight,Pink Rot,3
+Healthy,Early Blight,2
+Late Blight,Common Scab,2
+Early Blight,Common Scab,1
+Early Blight,Dry Rot,1

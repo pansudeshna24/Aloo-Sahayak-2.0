@@ -1,0 +1,405 @@
+/*
+=========================================================
+Aloo Sahayak 2.0
+Responsive and Mobile Styles
+=========================================================
+*/
+
+
+/* ======================================================
+   Tablet and Smaller Desktop
+   ====================================================== */
+
+@media screen and (max-width: 1024px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    [data-testid="stSidebar"] {
+        min-width: 260px;
+    }
+
+    .navbar-title {
+        font-size: 1.4rem !important;
+    }
+
+    .navbar-subtitle {
+        font-size: 0.82rem !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.45rem;
+    }
+}
+
+
+/* ======================================================
+   Mobile Layout
+   ====================================================== */
+
+@media screen and (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 0.75rem;
+        padding-left: 0.8rem;
+        padding-right: 0.8rem;
+        padding-bottom: 1.5rem;
+    }
+
+    [data-testid="stHeader"] {
+        height: 3rem;
+    }
+
+    [data-testid="stSidebar"] {
+        min-width: min(85vw, 300px);
+        max-width: min(85vw, 300px);
+    }
+
+
+    /* --------------------------------------------------
+       Typography
+       -------------------------------------------------- */
+
+    h1 {
+        font-size: 1.65rem !important;
+    }
+
+    h2 {
+        font-size: 1.35rem !important;
+    }
+
+    h3 {
+        font-size: 1.12rem !important;
+    }
+
+    p,
+    li,
+    label {
+        font-size: 0.92rem;
+    }
+
+
+    /* --------------------------------------------------
+       Columns
+       -------------------------------------------------- */
+
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap;
+        gap: 0.75rem !important;
+    }
+
+    [data-testid="stHorizontalBlock"] > div {
+        min-width: min(100%, 220px);
+        flex: 1 1 100% !important;
+        width: 100% !important;
+    }
+
+
+    /* --------------------------------------------------
+       Navbar
+       -------------------------------------------------- */
+
+    .navbar-title-container {
+        text-align: center;
+    }
+
+    .navbar-title {
+        font-size: 1.35rem !important;
+    }
+
+    .navbar-subtitle {
+        font-size: 0.78rem !important;
+    }
+
+    .navbar-logo-fallback {
+        font-size: 2rem !important;
+    }
+
+
+    /* --------------------------------------------------
+       Sidebar
+       -------------------------------------------------- */
+
+    [data-testid="stSidebarContent"] {
+        padding-top: 0.75rem;
+    }
+
+    [data-testid="stSidebar"] .stButton > button {
+        min-height: 2.8rem;
+    }
+
+    .sidebar-user-card {
+        padding: 0.8rem !important;
+    }
+
+
+    /* --------------------------------------------------
+       Cards
+       -------------------------------------------------- */
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        border-radius: 0.75rem;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"]:hover {
+        transform: none;
+    }
+
+
+    /* --------------------------------------------------
+       Forms and Inputs
+       -------------------------------------------------- */
+
+    [data-testid="stForm"] {
+        padding: 0.9rem;
+    }
+
+    input,
+    textarea,
+    select {
+        font-size: 16px !important;
+    }
+
+    [data-baseweb="input"] > div,
+    [data-baseweb="textarea"] > div,
+    [data-baseweb="select"] > div {
+        min-height: 2.75rem;
+    }
+
+    textarea {
+        min-height: 100px;
+    }
+
+
+    /* --------------------------------------------------
+       Buttons
+       -------------------------------------------------- */
+
+    .stButton > button,
+    .stFormSubmitButton > button,
+    .stDownloadButton > button,
+    .stLinkButton > a {
+        width: 100%;
+        min-height: 2.75rem;
+        font-size: 0.92rem;
+    }
+
+    .stButton > button:hover,
+    .stFormSubmitButton > button:hover,
+    .stDownloadButton > button:hover,
+    .stLinkButton > a:hover {
+        transform: none;
+    }
+
+
+    /* --------------------------------------------------
+       File Uploader
+       -------------------------------------------------- */
+
+    [data-testid="stFileUploaderDropzone"] {
+        min-height: 120px;
+        padding: 0.75rem;
+    }
+
+    [data-testid="stFileUploaderDropzone"] section {
+        padding: 0.5rem;
+    }
+
+
+    /* --------------------------------------------------
+       Images
+       -------------------------------------------------- */
+
+    [data-testid="stImage"] img {
+        max-height: 420px;
+        object-fit: contain;
+    }
+
+
+    /* --------------------------------------------------
+       Popovers
+       -------------------------------------------------- */
+
+    [data-testid="stPopoverBody"] {
+        min-width: min(88vw, 340px);
+        max-width: 88vw;
+    }
+
+
+    /* --------------------------------------------------
+       Metrics
+       -------------------------------------------------- */
+
+    [data-testid="stMetric"] {
+        padding: 0.65rem;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.35rem;
+    }
+
+
+    /* --------------------------------------------------
+       Progress Tracker
+       -------------------------------------------------- */
+
+    [data-testid="stProgress"] > div {
+        height: 0.55rem;
+    }
+
+
+    /* --------------------------------------------------
+       Chat
+       -------------------------------------------------- */
+
+    [data-testid="stChatMessage"] {
+        padding: 0.75rem;
+        margin-bottom: 0.6rem;
+    }
+
+    [data-testid="stChatInput"] {
+        margin-left: 0.25rem;
+        margin-right: 0.25rem;
+    }
+
+
+    /* --------------------------------------------------
+       Tabs
+       -------------------------------------------------- */
+
+    [data-baseweb="tab-list"] {
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: thin;
+    }
+
+    [data-baseweb="tab"] {
+        flex-shrink: 0;
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+
+    /* --------------------------------------------------
+       Expanders
+       -------------------------------------------------- */
+
+    [data-testid="stExpander"] summary {
+        font-size: 0.92rem;
+    }
+
+
+    /* --------------------------------------------------
+       Footer
+       -------------------------------------------------- */
+
+    .app-footer {
+        padding: 0.75rem 0;
+        font-size: 0.78rem;
+    }
+}
+
+
+/* ======================================================
+   Small Mobile Devices
+   ====================================================== */
+
+@media screen and (max-width: 480px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-left: 0.55rem;
+        padding-right: 0.55rem;
+    }
+
+    h1 {
+        font-size: 1.45rem !important;
+    }
+
+    h2 {
+        font-size: 1.22rem !important;
+    }
+
+    h3 {
+        font-size: 1.05rem !important;
+    }
+
+    .navbar-subtitle {
+        display: none;
+    }
+
+    [data-testid="stHorizontalBlock"] {
+        gap: 0.5rem !important;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"] {
+        border-radius: 0.65rem;
+    }
+
+    [data-testid="stForm"] {
+        padding: 0.7rem;
+    }
+
+    [data-testid="stMetric"] {
+        text-align: center;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.2rem;
+    }
+
+    [data-testid="stFileUploaderDropzone"] {
+        min-height: 105px;
+    }
+
+    [data-testid="stPopoverBody"] {
+        min-width: 92vw;
+        max-width: 92vw;
+    }
+
+    [data-testid="stImage"] img {
+        max-height: 320px;
+    }
+}
+
+
+/* ======================================================
+   Landscape Mobile
+   ====================================================== */
+
+@media screen and (max-width: 900px) and (orientation: landscape) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 0.5rem;
+    }
+
+    [data-testid="stSidebar"] {
+        max-width: 280px;
+    }
+
+    [data-testid="stImage"] img {
+        max-height: 300px;
+    }
+}
+
+
+/* ======================================================
+   Touch Devices
+   ====================================================== */
+
+@media (hover: none) and (pointer: coarse) {
+    .stButton > button,
+    .stFormSubmitButton > button,
+    .stDownloadButton > button,
+    .stLinkButton > a {
+        min-height: 44px;
+    }
+
+    [data-testid="stCheckbox"],
+    [data-testid="stRadio"],
+    [data-testid="stToggle"] {
+        min-height: 40px;
+    }
+
+    [data-testid="stVerticalBlockBorderWrapper"]:hover,
+    [data-testid="stMetric"]:hover {
+        transform: none;
+    }
+}

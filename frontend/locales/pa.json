@@ -1,0 +1,171 @@
+{
+    "app": {
+        "name": "ਆਲੂ ਸਹਾਇਕ 2.0",
+        "subtitle": "AI ਆਧਾਰਿਤ ਆਲੂ ਰੋਗ ਅਤੇ ਕੀਟ ਪ੍ਰਬੰਧਨ"
+    },
+
+    "navigation": {
+        "title": "ਨੇਵੀਗੇਸ਼ਨ",
+        "home": "ਮੁੱਖ ਪੰਨਾ",
+        "image_analyzer": "ਚਿੱਤਰ ਵਿਸ਼ਲੇਸ਼ਕ",
+        "disease_diagnosis": "ਰੋਗ ਨਿਦਾਨ",
+        "new_chat": "ਨਵੀਂ ਚੈਟ",
+        "refresh": "ਰਿਫ੍ਰੈਸ਼",
+        "chat_history": "ਚੈਟ ਇਤਿਹਾਸ",
+        "profile": "ਪ੍ਰੋਫਾਈਲ",
+        "settings": "ਸੈਟਿੰਗਾਂ",
+        "logout": "ਲੌਗ ਆਉਟ"
+    },
+
+    "language": {
+        "title": "ਭਾਸ਼ਾ",
+        "form_language": "ਫਾਰਮ ਦੀ ਭਾਸ਼ਾ",
+        "answer_language": "ਜਵਾਬ ਦੀ ਭਾਸ਼ਾ",
+        "select_language": "ਭਾਸ਼ਾ ਚੁਣੋ",
+        "application_language": "ਐਪਲੀਕੇਸ਼ਨ ਭਾਸ਼ਾ"
+    },
+
+    "common": {
+        "continue": "ਜਾਰੀ ਰੱਖੋ",
+        "back": "ਪਿੱਛੇ",
+        "next": "ਅੱਗੇ",
+        "previous": "ਪਿਛਲਾ",
+        "submit": "ਜਮ੍ਹਾਂ ਕਰੋ",
+        "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+        "cancel": "ਰੱਦ ਕਰੋ",
+        "save": "ਸੇਵ ਕਰੋ",
+        "delete": "ਮਿਟਾਓ",
+        "edit": "ਸੋਧ ਕਰੋ",
+        "close": "ਬੰਦ ਕਰੋ",
+        "yes": "ਹਾਂ",
+        "no": "ਨਹੀਂ",
+        "optional": "ਵਿਕਲਪਿਕ",
+        "required": "ਲਾਜ਼ਮੀ",
+        "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+        "error": "ਗਲਤੀ",
+        "success": "ਸਫਲ",
+        "select": "ਚੁਣੋ"
+    },
+
+    "diagnosis": {
+        "title": "ਰੋਗ ਨਿਦਾਨ",
+        "subtitle": "ਸੰਭਾਵਿਤ ਆਲੂ ਰੋਗ ਦੀ ਪਛਾਣ ਕਰਨ ਲਈ ਮਾਰਗਦਰਸ਼ਿਤ ਕਦਮ ਪੂਰੇ ਕਰੋ।",
+
+        "progress": {
+            "title": "ਨਿਦਾਨ ਪ੍ਰਗਤੀ",
+            "workflow_completed": "ਪ੍ਰਕਿਰਿਆ ਪੂਰੀ ਹੋਈ",
+            "step": "ਕਦਮ"
+        },
+
+        "steps": {
+            "crop_details": "ਫਸਲ ਵੇਰਵੇ",
+            "image_observation": "ਚਿੱਤਰ ਅਤੇ ਨਿਰੀਖਣ",
+            "symptom_questions": "ਲੱਛਣ ਸਵਾਲ",
+            "review": "ਸਮੀਖਿਆ",
+            "analysis": "ਵਿਸ਼ਲੇਸ਼ਣ",
+            "diagnosis": "ਨਿਦਾਨ"
+        },
+
+        "crop_details": {
+            "title": "ਕਦਮ 1: ਫਸਲ ਵੇਰਵੇ",
+            "subtitle": "ਫਸਲ ਅਤੇ ਖੇਤ ਦੀ ਜਾਣਕਾਰੀ ਵਿਕਲਪਿਕ ਹੈ। ਤੁਸੀਂ ਇਸ ਕਦਮ ਨੂੰ ਛੱਡ ਸਕਦੇ ਹੋ।",
+            "section_title": "ਫਸਲ ਅਤੇ ਖੇਤ ਦੀ ਜਾਣਕਾਰੀ",
+
+            "potato_variety": "ਆਲੂ ਦੀ ਕਿਸਮ",
+            "select_variety": "ਕਿਸਮ ਚੁਣੋ",
+
+            "crop_age": "ਫਸਲ ਦੀ ਉਮਰ (ਦਿਨ)",
+
+            "farm_location": "ਖੇਤ ਦਾ ਸਥਾਨ",
+            "farm_location_placeholder": "ਪਿੰਡ, ਜ਼ਿਲ੍ਹਾ ਅਤੇ ਰਾਜ",
+
+            "affected_crop_part": "ਪ੍ਰਭਾਵਿਤ ਫਸਲ ਦਾ ਹਿੱਸਾ",
+            "select_affected_part": "ਪ੍ਰਭਾਵਿਤ ਹਿੱਸਾ ਚੁਣੋ",
+
+            "date_symptoms_observed": "ਲੱਛਣ ਦੇਖਣ ਦੀ ਤਾਰੀਖ",
+
+            "soil_type": "ਮਿੱਟੀ ਦੀ ਕਿਸਮ",
+            "select_soil_type": "ਮਿੱਟੀ ਦੀ ਕਿਸਮ ਚੁਣੋ",
+
+            "irrigation_method": "ਸਿੰਚਾਈ ਵਿਧੀ",
+            "select_irrigation_method": "ਸਿੰਚਾਈ ਵਿਧੀ ਚੁਣੋ",
+
+            "recent_weather_conditions": "ਹਾਲੀਆ ਮੌਸਮ ਦੀ ਸਥਿਤੀ",
+            "select_recent_weather": "ਮੌਸਮ ਚੁਣੋ",
+
+            "visible_symptoms": "ਦਿੱਖਣ ਵਾਲੇ ਲੱਛਣ",
+
+            "skip": "ਇਹ ਕਦਮ ਛੱਡੋ",
+            "continue": "ਜਾਰੀ ਰੱਖੋ"
+        },
+
+        "image_observation": {
+            "title": "ਕਦਮ 2: ਚਿੱਤਰ ਅਤੇ ਨਿਰੀਖਣ",
+            "upload_image": "ਆਲੂ ਦੇ ਪੌਦੇ ਦੀ ਤਸਵੀਰ ਅਪਲੋਡ ਕਰੋ",
+            "observation": "ਨਿਰੀਖਣ",
+            "image_optional": "ਚਿੱਤਰ ਅਪਲੋਡ ਕਰਨਾ ਵਿਕਲਪਿਕ ਹੈ"
+        },
+
+        "symptoms": {
+            "title": "ਕਦਮ 3: ਲੱਛਣ ਸਵਾਲ",
+            "answer_question": "ਹੇਠਾਂ ਦਿੱਤੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿਓ"
+        },
+
+        "review": {
+            "title": "ਕਦਮ 4: ਸਮੀਖਿਆ",
+            "subtitle": "ਨਿਦਾਨ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੇ ਜਵਾਬਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰੋ",
+            "confirm_diagnose": "ਪੁਸ਼ਟੀ ਕਰੋ ਅਤੇ ਨਿਦਾਨ ਕਰੋ"
+        },
+
+        "analysis": {
+            "title": "ਕਦਮ 5: ਵਿਸ਼ਲੇਸ਼ਣ",
+            "generating": "ਤੁਹਾਡੇ ਜਵਾਬਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...",
+            "please_wait": "ਕਿਰਪਾ ਕਰਕੇ ਉਡੀਕ ਕਰੋ..."
+        },
+
+        "result": {
+            "title": "ਨਿਦਾਨ ਨਤੀਜਾ",
+            "possible_disease": "ਸੰਭਾਵਿਤ ਰੋਗ",
+            "confidence": "ਭਰੋਸੇ ਦਾ ਪੱਧਰ",
+            "symptoms": "ਪਛਾਣੇ ਗਏ ਲੱਛਣ",
+            "recommendations": "ਸਿਫਾਰਸ਼ਾਂ",
+            "treatment": "ਇਲਾਜ",
+            "prevention": "ਰੋਕਥਾਮ"
+        },
+
+        "errors": {
+            "unable_generate": "ਨਿਦਾਨ ਤਿਆਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।",
+            "answers_required": "ਕਿਰਪਾ ਕਰਕੇ ਸਾਰੇ ਲਾਜ਼ਮੀ ਜਵਾਬ ਦਿਓ।",
+            "analysis_failed": "ਰੋਗ ਵਿਸ਼ਲੇਸ਼ਣ ਅਸਫਲ ਹੋ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+        }
+    },
+
+    "chat": {
+        "title": "ਚੈਟ",
+        "new_chat": "ਨਵੀਂ ਚੈਟ",
+        "placeholder": "ਆਪਣਾ ਸਵਾਲ ਇੱਥੇ ਲਿਖੋ...",
+        "send": "ਭੇਜੋ",
+        "clear": "ਚੈਟ ਸਾਫ਼ ਕਰੋ"
+    },
+
+    "image_analyzer": {
+        "title": "ਚਿੱਤਰ ਵਿਸ਼ਲੇਸ਼ਕ",
+        "upload": "ਚਿੱਤਰ ਅਪਲੋਡ ਕਰੋ",
+        "analyze": "ਚਿੱਤਰ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ",
+        "drag_drop": "ਚਿੱਤਰ ਇੱਥੇ ਖਿੱਚੋ ਜਾਂ ਬ੍ਰਾਊਜ਼ ਕਰੋ"
+    },
+
+    "weather": {
+        "title": "ਮੌਸਮ",
+        "temperature": "ਤਾਪਮਾਨ",
+        "humidity": "ਨਮੀ",
+        "rainfall": "ਵਰਖਾ"
+    },
+
+    "keyboard": {
+        "title": "ਵਰਚੁਅਲ ਕੀਬੋਰਡ",
+        "clear": "ਸਾਫ਼ ਕਰੋ",
+        "space": "ਸਪੇਸ",
+        "backspace": "ਪਿੱਛੇ ਮਿਟਾਓ"
+    }
+}

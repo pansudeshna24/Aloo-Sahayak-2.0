@@ -1,0 +1,189 @@
+{
+    "model": "backend/ai/cnn/models/potato_efficientnet.keras",
+    "test_dataset": "C:\\potato_Disease_helper_RAG_Chatbot-phase2\\data\\testing_data_real",
+    "total_images": 2812,
+    "overall": {
+        "accuracy": 55.48,
+        "precision": 55.08,
+        "recall": 55.48,
+        "f1_score": 54.66
+    },
+    "model_classes": [
+        "Black Scurf",
+        "Blackleg",
+        "Common Scab",
+        "Dry Rot",
+        "Pink Rot",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy"
+    ],
+    "folder_mapping": {
+        "Potato Early Blight": "Potato___Early_blight",
+        "Potato Healthy Leaves": "Potato___healthy",
+        "Potato Initital Late Blight": "Potato___Late_blight",
+        "Potato Late Blight": "Potato___Late_blight"
+    },
+    "per_class": {
+        "Black Scurf": {
+            "test_images": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "accuracy": 0.0
+        },
+        "Blackleg": {
+            "test_images": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "accuracy": 0.0
+        },
+        "Common Scab": {
+            "test_images": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "accuracy": 0.0
+        },
+        "Dry Rot": {
+            "test_images": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "accuracy": 0.0
+        },
+        "Pink Rot": {
+            "test_images": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "accuracy": 0.0
+        },
+        "Potato___Early_blight": {
+            "test_images": 751,
+            "correct": 111,
+            "incorrect": 640,
+            "accuracy": 14.78
+        },
+        "Potato___Late_blight": {
+            "test_images": 1916,
+            "correct": 1314,
+            "incorrect": 602,
+            "accuracy": 68.58
+        },
+        "Potato___healthy": {
+            "test_images": 145,
+            "correct": 135,
+            "incorrect": 10,
+            "accuracy": 93.1
+        }
+    },
+    "per_folder": {
+        "Potato Early Blight": {
+            "mapped_class": "Potato___Early_blight",
+            "total_images": 751,
+            "correct": 111,
+            "incorrect": 640,
+            "accuracy": 14.78
+        },
+        "Potato Healthy Leaves": {
+            "mapped_class": "Potato___healthy",
+            "total_images": 145,
+            "correct": 135,
+            "incorrect": 10,
+            "accuracy": 93.1
+        },
+        "Potato Initital Late Blight": {
+            "mapped_class": "Potato___Late_blight",
+            "total_images": 34,
+            "correct": 17,
+            "incorrect": 17,
+            "accuracy": 50.0
+        },
+        "Potato Late Blight": {
+            "mapped_class": "Potato___Late_blight",
+            "total_images": 1882,
+            "correct": 1297,
+            "incorrect": 585,
+            "accuracy": 68.92
+        }
+    },
+    "confusion_matrix": [
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            6,
+            1,
+            1,
+            6,
+            111,
+            557,
+            69
+        ],
+        [
+            4,
+            8,
+            2,
+            16,
+            3,
+            447,
+            1314,
+            122
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            8,
+            135
+        ]
+    ]
+}

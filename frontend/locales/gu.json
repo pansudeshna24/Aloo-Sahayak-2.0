@@ -1,0 +1,171 @@
+{
+    "app": {
+        "name": "આલૂ સહાયક 2.0",
+        "subtitle": "AI આધારિત બટાકા રોગ અને જીવાત વ્યવસ્થાપન"
+    },
+
+    "navigation": {
+        "title": "નેવિગેશન",
+        "home": "હોમ",
+        "image_analyzer": "છબી વિશ્લેષક",
+        "disease_diagnosis": "રોગ નિદાન",
+        "new_chat": "નવી ચેટ",
+        "refresh": "રીફ્રેશ",
+        "chat_history": "ચેટ ઇતિહાસ",
+        "profile": "પ્રોફાઇલ",
+        "settings": "સેટિંગ્સ",
+        "logout": "લૉગઆઉટ"
+    },
+
+    "language": {
+        "title": "ભાષા",
+        "form_language": "ફોર્મ ભાષા",
+        "answer_language": "જવાબની ભાષા",
+        "select_language": "ભાષા પસંદ કરો",
+        "application_language": "એપ્લિકેશન ભાષા"
+    },
+
+    "common": {
+        "continue": "આગળ વધો",
+        "back": "પાછળ",
+        "next": "આગળ",
+        "previous": "પાછળ",
+        "submit": "સબમિટ કરો",
+        "confirm": "પુષ્ટિ કરો",
+        "cancel": "રદ કરો",
+        "save": "સાચવો",
+        "delete": "કાઢી નાખો",
+        "edit": "સંપાદિત કરો",
+        "close": "બંધ કરો",
+        "yes": "હા",
+        "no": "ના",
+        "optional": "વૈકલ્પિક",
+        "required": "જરૂરી",
+        "loading": "લોડ થઈ રહ્યું છે...",
+        "error": "ભૂલ",
+        "success": "સફળ",
+        "select": "પસંદ કરો"
+    },
+
+    "diagnosis": {
+        "title": "રોગ નિદાન",
+        "subtitle": "સંભવિત બટાકાના રોગને ઓળખવા માટે માર્ગદર્શિત પગલાં પૂર્ણ કરો।",
+
+        "progress": {
+            "title": "નિદાન પ્રગતિ",
+            "workflow_completed": "પ્રક્રિયા પૂર્ણ થઈ",
+            "step": "પગલું"
+        },
+
+        "steps": {
+            "crop_details": "પાકની વિગતો",
+            "image_observation": "છબી અને અવલોકન",
+            "symptom_questions": "લક્ષણોના પ્રશ્નો",
+            "review": "સમીક્ષા",
+            "analysis": "વિશ્લેષણ",
+            "diagnosis": "નિદાન"
+        },
+
+        "crop_details": {
+            "title": "પગલું 1: પાકની વિગતો",
+            "subtitle": "પાક અને ખેતરની વિગતો વૈકલ્પિક છે. તમે આ પગલું છોડી શકો છો.",
+            "section_title": "પાક અને ખેતરની વિગતો",
+
+            "potato_variety": "બટાકાની જાત",
+            "select_variety": "જાત પસંદ કરો",
+
+            "crop_age": "પાકની ઉંમર (દિવસ)",
+
+            "farm_location": "ખેતરનું સ્થાન",
+            "farm_location_placeholder": "ગામ, જિલ્લો અને રાજ્ય",
+
+            "affected_crop_part": "પ્રભાવિત પાકનો ભાગ",
+            "select_affected_part": "પ્રભાવિત ભાગ પસંદ કરો",
+
+            "date_symptoms_observed": "લક્ષણો જોવા મળ્યાની તારીખ",
+
+            "soil_type": "માટીનો પ્રકાર",
+            "select_soil_type": "માટીનો પ્રકાર પસંદ કરો",
+
+            "irrigation_method": "સિંચાઈ પદ્ધતિ",
+            "select_irrigation_method": "સિંચાઈ પદ્ધતિ પસંદ કરો",
+
+            "recent_weather_conditions": "તાજેતરની હવામાન પરિસ્થિતિ",
+            "select_recent_weather": "હવામાન પસંદ કરો",
+
+            "visible_symptoms": "દેખાતા લક્ષણો",
+
+            "skip": "આ પગલું છોડો",
+            "continue": "આગળ વધો"
+        },
+
+        "image_observation": {
+            "title": "પગલું 2: છબી અને અવલોકન",
+            "upload_image": "બટાકાના છોડની છબી અપલોડ કરો",
+            "observation": "અવલોકન",
+            "image_optional": "છબી અપલોડ કરવી વૈકલ્પિક છે"
+        },
+
+        "symptoms": {
+            "title": "પગલું 3: લક્ષણોના પ્રશ્નો",
+            "answer_question": "નીચેના પ્રશ્નનો જવાબ આપો"
+        },
+
+        "review": {
+            "title": "પગલું 4: સમીક્ષા",
+            "subtitle": "નિદાન પહેલાં તમારા જવાબોની સમીક્ષા કરો",
+            "confirm_diagnose": "પુષ્ટિ કરો અને નિદાન કરો"
+        },
+
+        "analysis": {
+            "title": "પગલું 5: વિશ્લેષણ",
+            "generating": "તમારા જવાબોનું વિશ્લેષણ થઈ રહ્યું છે...",
+            "please_wait": "કૃપા કરીને રાહ જુઓ..."
+        },
+
+        "result": {
+            "title": "નિદાન પરિણામ",
+            "possible_disease": "સંભવિત રોગ",
+            "confidence": "વિશ્વાસ સ્તર",
+            "symptoms": "ઓળખાયેલા લક્ષણો",
+            "recommendations": "ભલામણો",
+            "treatment": "ઉપચાર",
+            "prevention": "રોકથામ"
+        },
+
+        "errors": {
+            "unable_generate": "નિદાન બનાવી શકાયું નથી.",
+            "answers_required": "કૃપા કરીને બધા જરૂરી જવાબો આપો.",
+            "analysis_failed": "નિદાન વિશ્લેષણ નિષ્ફળ ગયું. કૃપા કરીને ફરી પ્રયાસ કરો."
+        }
+    },
+
+    "chat": {
+        "title": "ચેટ",
+        "new_chat": "નવી ચેટ",
+        "placeholder": "તમારો પ્રશ્ન અહીં લખો...",
+        "send": "મોકલો",
+        "clear": "ચેટ સાફ કરો"
+    },
+
+    "image_analyzer": {
+        "title": "છબી વિશ્લેષક",
+        "upload": "છબી અપલોડ કરો",
+        "analyze": "છબીનું વિશ્લેષણ કરો",
+        "drag_drop": "છબી અહીં ખેંચો અથવા બ્રાઉઝ કરો"
+    },
+
+    "weather": {
+        "title": "હવામાન",
+        "temperature": "તાપમાન",
+        "humidity": "ભેજ",
+        "rainfall": "વરસાદ"
+    },
+
+    "keyboard": {
+        "title": "વર્ચ્યુઅલ કીબોર્ડ",
+        "clear": "સાફ કરો",
+        "space": "સ્પેસ",
+        "backspace": "પાછળ કાઢો"
+    }
+}

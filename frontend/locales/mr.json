@@ -1,0 +1,171 @@
+{
+    "app": {
+        "name": "आलू सहाय्यक 2.0",
+        "subtitle": "एआय आधारित बटाटा रोग आणि कीड व्यवस्थापन"
+    },
+
+    "navigation": {
+        "title": "नेव्हिगेशन",
+        "home": "मुख्यपृष्ठ",
+        "image_analyzer": "प्रतिमा विश्लेषक",
+        "disease_diagnosis": "रोग निदान",
+        "new_chat": "नवीन संभाषण",
+        "refresh": "रीफ्रेश",
+        "chat_history": "संभाषण इतिहास",
+        "profile": "प्रोफाइल",
+        "settings": "सेटिंग्ज",
+        "logout": "बाहेर पडा"
+    },
+
+    "language": {
+        "title": "भाषा",
+        "form_language": "फॉर्मची भाषा",
+        "answer_language": "उत्तराची भाषा",
+        "select_language": "भाषा निवडा",
+        "application_language": "अॅप्लिकेशनची भाषा"
+    },
+
+    "common": {
+        "continue": "पुढे जा",
+        "back": "मागे",
+        "next": "पुढील",
+        "previous": "मागील",
+        "submit": "सबमिट करा",
+        "confirm": "पुष्टी करा",
+        "cancel": "रद्द करा",
+        "save": "जतन करा",
+        "delete": "हटवा",
+        "edit": "संपादित करा",
+        "close": "बंद करा",
+        "yes": "होय",
+        "no": "नाही",
+        "optional": "ऐच्छिक",
+        "required": "आवश्यक",
+        "loading": "लोड होत आहे...",
+        "error": "त्रुटी",
+        "success": "यशस्वी",
+        "select": "निवडा"
+    },
+
+    "diagnosis": {
+        "title": "रोग निदान",
+        "subtitle": "संभाव्य बटाटा रोग ओळखण्यासाठी मार्गदर्शित प्रक्रिया पूर्ण करा।",
+
+        "progress": {
+            "title": "निदान प्रगती",
+            "workflow_completed": "प्रक्रिया पूर्ण झाली",
+            "step": "टप्पा"
+        },
+
+        "steps": {
+            "crop_details": "पीक तपशील",
+            "image_observation": "प्रतिमा आणि निरीक्षण",
+            "symptom_questions": "लक्षणांचे प्रश्न",
+            "review": "पुनरावलोकन",
+            "analysis": "विश्लेषण",
+            "diagnosis": "निदान"
+        },
+
+        "crop_details": {
+            "title": "टप्पा 1: पीक तपशील",
+            "subtitle": "पीक आणि शेताची माहिती ऐच्छिक आहे. तुम्ही हा टप्पा वगळून पुढे जाऊ शकता.",
+            "section_title": "पीक आणि शेताची माहिती",
+
+            "potato_variety": "बटाट्याची जात",
+            "select_variety": "जात निवडा",
+
+            "crop_age": "पिकाचे वय (दिवस)",
+
+            "farm_location": "शेताचे स्थान",
+            "farm_location_placeholder": "गाव, जिल्हा आणि राज्य",
+
+            "affected_crop_part": "प्रभावित पिकाचा भाग",
+            "select_affected_part": "प्रभावित भाग निवडा",
+
+            "date_symptoms_observed": "लक्षणे दिसण्याची तारीख",
+
+            "soil_type": "मातीचा प्रकार",
+            "select_soil_type": "मातीचा प्रकार निवडा",
+
+            "irrigation_method": "सिंचन पद्धत",
+            "select_irrigation_method": "सिंचन पद्धत निवडा",
+
+            "recent_weather_conditions": "अलीकडील हवामान परिस्थिती",
+            "select_recent_weather": "हवामान निवडा",
+
+            "visible_symptoms": "दृश्यमान लक्षणे",
+
+            "skip": "हा टप्पा वगळा",
+            "continue": "पुढे जा"
+        },
+
+        "image_observation": {
+            "title": "टप्पा 2: प्रतिमा आणि निरीक्षण",
+            "upload_image": "बटाट्याच्या झाडाची प्रतिमा अपलोड करा",
+            "observation": "निरीक्षण",
+            "image_optional": "प्रतिमा अपलोड करणे ऐच्छिक आहे"
+        },
+
+        "symptoms": {
+            "title": "टप्पा 3: लक्षणांचे प्रश्न",
+            "answer_question": "खालील प्रश्नाचे उत्तर द्या"
+        },
+
+        "review": {
+            "title": "टप्पा 4: पुनरावलोकन",
+            "subtitle": "निदान करण्यापूर्वी तुमच्या उत्तरांचे पुनरावलोकन करा",
+            "confirm_diagnose": "पुष्टी करा आणि निदान करा"
+        },
+
+        "analysis": {
+            "title": "टप्पा 5: विश्लेषण",
+            "generating": "तुमच्या उत्तरांचे विश्लेषण केले जात आहे...",
+            "please_wait": "कृपया प्रतीक्षा करा..."
+        },
+
+        "result": {
+            "title": "निदान परिणाम",
+            "possible_disease": "संभाव्य रोग",
+            "confidence": "विश्वास पातळी",
+            "symptoms": "ओळखलेली लक्षणे",
+            "recommendations": "शिफारसी",
+            "treatment": "उपचार",
+            "prevention": "प्रतिबंध"
+        },
+
+        "errors": {
+            "unable_generate": "निदान तयार करता आले नाही.",
+            "answers_required": "सर्व आवश्यक उत्तरे द्या.",
+            "analysis_failed": "निदान विश्लेषण अयशस्वी झाले. कृपया पुन्हा प्रयत्न करा।"
+        }
+    },
+
+    "chat": {
+        "title": "चॅट",
+        "new_chat": "नवीन चॅट",
+        "placeholder": "तुमचा प्रश्न येथे लिहा...",
+        "send": "पाठवा",
+        "clear": "चॅट साफ करा"
+    },
+
+    "image_analyzer": {
+        "title": "प्रतिमा विश्लेषक",
+        "upload": "प्रतिमा अपलोड करा",
+        "analyze": "प्रतिमा विश्लेषित करा",
+        "drag_drop": "प्रतिमा येथे ड्रॅग करा किंवा ब्राउझ करा"
+    },
+
+    "weather": {
+        "title": "हवामान",
+        "temperature": "तापमान",
+        "humidity": "आर्द्रता",
+        "rainfall": "पाऊस"
+    },
+
+    "keyboard": {
+        "title": "आभासी कीबोर्ड",
+        "clear": "साफ करा",
+        "space": "स्पेस",
+        "backspace": "मागे हटवा"
+    }
+}

@@ -1,0 +1,380 @@
+/*
+=========================================================
+Aloo Sahayak 2.0
+Light Theme
+=========================================================
+*/
+
+:root {
+    color-scheme: light;
+
+    --background-primary: #eef5ef;
+    --background-secondary: #e2ede5;
+    --background-card: #ffffff;
+    --background-hover: #dcfce7;
+
+    --text-primary: #10231a;
+    --text-secondary: #294737;
+    --text-muted: #587164;
+
+    --brand-primary: #16803d;
+    --brand-primary-hover: #116530;
+    --brand-secondary: #0369a1;
+
+    --border-color: #b7cbbd;
+    --input-background: #f9fcfa;
+
+    --success-color: #16803d;
+    --warning-color: #d97706;
+    --error-color: #dc2626;
+    --info-color: #0369a1;
+
+    --shadow-color: rgba(15, 50, 30, 0.13);
+}
+
+/* Main application */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background-color: var(--background-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stHeader"] {
+    background-color: rgba(238, 245, 239, 0.92) !important;
+    backdrop-filter: blur(8px);
+}
+
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"] {
+    color: var(--text-primary) !important;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary) !important;
+}
+
+p, label, li {
+    color: var(--text-secondary);
+}
+
+small,
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: var(--text-muted) !important;
+}
+
+a {
+    color: var(--brand-secondary) !important;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #075985 !important;
+    text-decoration: underline;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: var(--background-secondary) !important;
+    border-right: 1px solid var(--border-color);
+}
+
+[data-testid="stSidebarContent"] {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: var(--border-color) !important;
+}
+
+/* Navbar */
+.navbar-title-container,
+.navbar-title {
+    color: var(--text-primary) !important;
+}
+
+.navbar-subtitle {
+    color: var(--text-muted) !important;
+}
+
+.navbar-logo-fallback {
+    color: var(--brand-primary) !important;
+}
+
+/* Cards and forms */
+[data-testid="stForm"],
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 6px 20px var(--shadow-color) !important;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stForm"] {
+    border-radius: 0.85rem !important;
+}
+
+.sidebar-user-card {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 4px 14px var(--shadow-color);
+}
+
+/* Inputs */
+[data-baseweb="input"] > div,
+[data-baseweb="textarea"] > div,
+[data-baseweb="select"] > div {
+    background-color: var(--input-background) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="input"] > div:focus-within,
+[data-baseweb="textarea"] > div:focus-within,
+[data-baseweb="select"] > div:focus-within {
+    border-color: var(--brand-primary) !important;
+    box-shadow: 0 0 0 1px var(--brand-primary);
+}
+
+input,
+textarea {
+    background-color: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    caret-color: var(--brand-primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 1;
+}
+
+[role="listbox"],
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+}
+
+[role="option"] {
+    color: var(--text-primary) !important;
+}
+
+[role="option"]:hover {
+    background-color: var(--background-hover) !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stFormSubmitButton > button,
+.stDownloadButton > button,
+.stLinkButton > a {
+    background-color: #f8fcf9;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary) !important;
+    border-radius: 0.55rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+                box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover,
+.stDownloadButton > button:hover,
+.stLinkButton > a:hover {
+    background-color: var(--background-hover) !important;
+    border-color: var(--brand-primary) !important;
+    color: var(--brand-primary-hover) !important;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    transform: translateY(-1px);
+}
+
+button[kind="primary"],
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"],
+[data-testid="stFormSubmitButton"] button {
+    background-color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+}
+
+button[kind="primary"]:hover,
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+    background-color: var(--brand-primary-hover) !important;
+    border-color: var(--brand-primary-hover) !important;
+    color: #ffffff !important;
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* Upload and camera */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #f5fbf6 !important;
+    border: 1px dashed #6d9c7a !important;
+    border-radius: 0.75rem;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    background-color: var(--background-hover) !important;
+    border-color: var(--brand-primary) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+    color: var(--text-secondary) !important;
+}
+
+[data-testid="stCameraInput"] {
+    background-color: var(--background-card) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Expanders and popovers */
+[data-testid="stExpander"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 0.65rem;
+}
+
+[data-testid="stExpander"] summary:hover {
+    color: var(--brand-primary) !important;
+}
+
+[data-testid="stPopoverBody"],
+[data-baseweb="popover"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color);
+    color: var(--text-primary) !important;
+    box-shadow: 0 10px 28px var(--shadow-color);
+}
+
+/* Tabs and selections */
+[data-baseweb="tab-list"] {
+    border-bottom-color: var(--border-color) !important;
+}
+
+[data-baseweb="tab"] {
+    color: var(--text-muted) !important;
+}
+
+[data-baseweb="tab"]:hover,
+[data-baseweb="tab"][aria-selected="true"] {
+    color: var(--brand-primary) !important;
+}
+
+[data-baseweb="tab-highlight"] {
+    background-color: var(--brand-primary) !important;
+}
+
+[data-testid="stRadio"] label,
+[data-testid="stCheckbox"] label,
+[data-testid="stToggle"] label {
+    color: var(--text-secondary) !important;
+}
+
+[data-baseweb="checkbox"] div[aria-checked="true"],
+button[role="switch"][aria-checked="true"] {
+    background-color: var(--brand-primary) !important;
+}
+
+/* Progress and metrics */
+[data-testid="stProgress"] > div {
+    background-color: #cfe7d5;
+}
+
+[data-testid="stProgress"] > div > div {
+    background-color: var(--brand-primary) !important;
+}
+
+[data-testid="stMetric"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-muted) !important;
+}
+
+/* Chat */
+[data-testid="stChatMessage"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 0.75rem;
+    box-shadow: 0 3px 10px var(--shadow-color);
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stChatInput"] {
+    background-color: var(--input-background) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Alerts and data */
+[data-testid="stAlert"] {
+    border-radius: 0.65rem;
+}
+
+[data-testid="stDataFrame"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color);
+    border-radius: 0.65rem;
+}
+
+hr {
+    border-color: var(--border-color) !important;
+    opacity: 0.85;
+}
+
+/* Authentication and form controls */
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stNumberInput"] input {
+    background-color: #f7fbf8 !important;
+    border: 1px solid #9fb9a7 !important;
+    color: #10231a !important;
+}
+
+[data-testid="stTextInput"] button {
+    background-color: transparent !important;
+    color: #294737 !important;
+}
+
+button[role="switch"] {
+    border: 1px solid #8ca696 !important;
+}
+
+/* Scrollbars */
+* {
+    scrollbar-color: #91aa98 var(--background-secondary);
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #91aa98;
+    border: 2px solid var(--background-secondary);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #708c78;
+}

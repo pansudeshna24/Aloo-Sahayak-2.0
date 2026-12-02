@@ -1,0 +1,362 @@
+/*
+=========================================================
+Aloo Sahayak 2.0
+Global Theme Styles
+=========================================================
+Shared layout, component geometry, typography and
+accessibility rules used by both light.css and dark.css.
+*/
+
+/* Global variables */
+:root {
+    --content-max-width: 1500px;
+
+    --radius-small: 0.4rem;
+    --radius-medium: 0.7rem;
+    --radius-large: 1rem;
+
+    --spacing-small: 0.5rem;
+    --spacing-medium: 1rem;
+    --spacing-large: 1.5rem;
+
+    --transition-fast: 0.18s ease;
+    --transition-normal: 0.25s ease;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Application container */
+[data-testid="stMainBlockContainer"] {
+    width: 100%;
+    max-width: var(--content-max-width);
+    padding-top: 1.25rem;
+    padding-bottom: 2rem;
+}
+
+[data-testid="stAppViewBlockContainer"] {
+    width: 100%;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+h2 {
+    font-size: clamp(1.45rem, 2.5vw, 2rem);
+}
+
+h3 {
+    font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+
+p, li, label, button, input, textarea, select {
+    line-height: 1.55;
+}
+
+/* Navbar */
+.navbar-title-container {
+    min-width: 0;
+}
+
+.navbar-title,
+.navbar-subtitle {
+    overflow-wrap: anywhere;
+}
+
+.navbar-logo-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    min-width: 280px;
+}
+
+[data-testid="stSidebarContent"] {
+    padding-top: 1rem;
+}
+
+.sidebar-user-card {
+    width: 100%;
+    border-radius: var(--radius-medium);
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    min-height: 2.65rem;
+    justify-content: flex-start;
+    text-align: left;
+}
+
+/* Cards and bordered containers */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: var(--radius-large);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal),
+        border-color var(--transition-normal);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    transform: translateY(-1px);
+}
+
+/* Buttons */
+.stButton > button,
+.stFormSubmitButton > button,
+.stDownloadButton > button,
+.stLinkButton > a {
+    min-height: 2.55rem;
+    border-radius: var(--radius-medium);
+    font-weight: 600;
+    white-space: normal;
+}
+
+.stButton > button:focus-visible,
+.stFormSubmitButton > button:focus-visible,
+.stDownloadButton > button:focus-visible,
+.stLinkButton > a:focus-visible {
+    outline: 3px solid rgba(34, 197, 94, 0.28);
+    outline-offset: 2px;
+}
+
+.stButton > button p,
+.stFormSubmitButton > button p {
+    margin: 0;
+}
+
+/* Form inputs */
+[data-baseweb="input"] > div,
+[data-baseweb="textarea"] > div,
+[data-baseweb="select"] > div {
+    border-radius: var(--radius-medium);
+    transition:
+        border-color var(--transition-fast),
+        box-shadow var(--transition-fast);
+}
+
+input,
+textarea {
+    font-size: 0.95rem !important;
+}
+
+textarea {
+    resize: vertical;
+}
+
+[data-testid="stTextInput"],
+[data-testid="stTextArea"],
+[data-testid="stNumberInput"],
+[data-testid="stSelectbox"],
+[data-testid="stMultiSelect"] {
+    margin-bottom: 0.2rem;
+}
+
+/* Forms */
+[data-testid="stForm"] {
+    border-radius: var(--radius-large);
+    padding: 1.2rem;
+}
+
+/* File upload */
+[data-testid="stFileUploaderDropzone"] {
+    min-height: 130px;
+    border-radius: var(--radius-large);
+    transition:
+        background-color var(--transition-fast),
+        border-color var(--transition-fast);
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    border-radius: var(--radius-medium);
+}
+
+/* Images */
+[data-testid="stImage"] img {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-medium);
+}
+
+[data-testid="stImage"] {
+    display: flex;
+    justify-content: center;
+}
+
+[data-testid="stImage"] figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    border-radius: var(--radius-medium);
+    overflow: hidden;
+}
+
+[data-testid="stExpander"] summary {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+/* Popovers */
+[data-testid="stPopoverBody"] {
+    min-width: 280px;
+    max-width: min(420px, 90vw);
+    border-radius: var(--radius-large);
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    border-radius: var(--radius-medium);
+    transition:
+        transform var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-1px);
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(1.35rem, 2vw, 2rem);
+}
+
+/* Progress bars */
+[data-testid="stProgress"] > div {
+    height: 0.65rem;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+[data-testid="stProgress"] > div > div {
+    border-radius: 999px;
+    transition: width 0.4s ease;
+}
+
+/* Chat */
+[data-testid="stChatMessage"] {
+    margin-bottom: 0.75rem;
+    padding: 0.9rem;
+    border-radius: var(--radius-large);
+}
+
+[data-testid="stChatInput"] {
+    border-radius: var(--radius-large);
+}
+
+[data-testid="stChatInput"] textarea {
+    max-height: 160px;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    border-radius: var(--radius-medium);
+}
+
+[data-testid="stAlert"] p:last-child {
+    margin-bottom: 0;
+}
+
+/* Audio and camera */
+[data-testid="stAudio"],
+[data-testid="stCameraInput"] {
+    width: 100%;
+}
+
+audio {
+    width: 100%;
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    overflow: hidden;
+    border-radius: var(--radius-medium);
+}
+
+/* Footer */
+.app-footer {
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center;
+    font-size: 0.875rem;
+    opacity: 0.75;
+}
+
+/* Utility classes */
+.text-center {
+    text-align: center;
+}
+
+.text-muted {
+    opacity: 0.72;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.no-margin {
+    margin: 0;
+}
+
+.section-spacing {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Motion */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+[data-testid="stMainBlockContainer"] > div {
+    animation: fade-in 0.28s ease-out;
+}
+
+/* Accessibility */
+:focus-visible {
+    outline: 3px solid rgba(34, 197, 94, 0.3);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

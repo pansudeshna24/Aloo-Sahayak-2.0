@@ -1,0 +1,629 @@
+image_name,image_path,source_folder,true_label,predicted_label,confidence,correct,_actual_normalized,_predicted_normalized,_confidence,_correct
+Eblight (191).jpg,data/testing_data_real\Potato Early Blight\Eblight (191).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (691).JPG,data/testing_data_real\Potato Early Blight\Eblight (691).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (534).JPG,data/testing_data_real\Potato Early Blight\Eblight (534).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (536).JPG,data/testing_data_real\Potato Early Blight\Eblight (536).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (372).JPG,data/testing_data_real\Potato Early Blight\Eblight (372).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (604).JPG,data/testing_data_real\Potato Early Blight\Eblight (604).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (283).JPG,data/testing_data_real\Potato Early Blight\Eblight (283).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (278).JPG,data/testing_data_real\Potato Early Blight\Eblight (278).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (651).JPG,data/testing_data_real\Potato Early Blight\Eblight (651).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (397).JPG,data/testing_data_real\Potato Early Blight\Eblight (397).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (648).JPG,data/testing_data_real\Potato Early Blight\Eblight (648).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,100.0,False,Early Blight,Late Blight,1.0,False
+Eblight (689).JPG,data/testing_data_real\Potato Early Blight\Eblight (689).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (155).jpg,data/testing_data_real\Potato Early Blight\Eblight (155).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (693).JPG,data/testing_data_real\Potato Early Blight\Eblight (693).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (222).jpg,data/testing_data_real\Potato Early Blight\Eblight (222).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (217).jpg,data/testing_data_real\Potato Early Blight\Eblight (217).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (577).JPG,data/testing_data_real\Potato Early Blight\Eblight (577).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (156).jpg,data/testing_data_real\Potato Early Blight\Eblight (156).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (273).JPG,data/testing_data_real\Potato Early Blight\Eblight (273).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (566).JPG,data/testing_data_real\Potato Early Blight\Eblight (566).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (628).JPG,data/testing_data_real\Potato Early Blight\Eblight (628).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (32).jpg,data/testing_data_real\Potato Early Blight\Eblight (32).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (409).JPG,data/testing_data_real\Potato Early Blight\Eblight (409).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (438).JPG,data/testing_data_real\Potato Early Blight\Eblight (438).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (403).JPG,data/testing_data_real\Potato Early Blight\Eblight (403).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.99,False,Early Blight,Late Blight,0.9998999999999999,False
+Eblight (148).jpg,data/testing_data_real\Potato Early Blight\Eblight (148).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (471).JPG,data/testing_data_real\Potato Early Blight\Eblight (471).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (431).JPG,data/testing_data_real\Potato Early Blight\Eblight (431).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (439).JPG,data/testing_data_real\Potato Early Blight\Eblight (439).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (457).JPG,data/testing_data_real\Potato Early Blight\Eblight (457).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (517).JPG,data/testing_data_real\Potato Early Blight\Eblight (517).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (491).JPG,data/testing_data_real\Potato Early Blight\Eblight (491).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (361).JPG,data/testing_data_real\Potato Early Blight\Eblight (361).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (633).JPG,data/testing_data_real\Potato Early Blight\Eblight (633).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (595).JPG,data/testing_data_real\Potato Early Blight\Eblight (595).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (608).JPG,data/testing_data_real\Potato Early Blight\Eblight (608).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (643).JPG,data/testing_data_real\Potato Early Blight\Eblight (643).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (653).JPG,data/testing_data_real\Potato Early Blight\Eblight (653).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (537).JPG,data/testing_data_real\Potato Early Blight\Eblight (537).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.98,False,Early Blight,Late Blight,0.9998,False
+Eblight (3).jpg,data/testing_data_real\Potato Early Blight\Eblight (3).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+Eblight (640).JPG,data/testing_data_real\Potato Early Blight\Eblight (640).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+Eblight (139).jpg,data/testing_data_real\Potato Early Blight\Eblight (139).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+Eblight (579).JPG,data/testing_data_real\Potato Early Blight\Eblight (579).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+Eblight (244).jpg,data/testing_data_real\Potato Early Blight\Eblight (244).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+Eblight (596).JPG,data/testing_data_real\Potato Early Blight\Eblight (596).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+Eblight (492).JPG,data/testing_data_real\Potato Early Blight\Eblight (492).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.97,False,Early Blight,Late Blight,0.9997,False
+LateBlight (774).JPG,data/testing_data_real\Potato Late Blight\LateBlight (774).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.96,False,Late Blight,Early Blight,0.9995999999999999,False
+Eblight (312).JPG,data/testing_data_real\Potato Early Blight\Eblight (312).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.96,False,Early Blight,Late Blight,0.9995999999999999,False
+Eblight (307).JPG,data/testing_data_real\Potato Early Blight\Eblight (307).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.96,False,Early Blight,Late Blight,0.9995999999999999,False
+Eblight (663).JPG,data/testing_data_real\Potato Early Blight\Eblight (663).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.95,False,Early Blight,Late Blight,0.9995,False
+Eblight (631).JPG,data/testing_data_real\Potato Early Blight\Eblight (631).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.95,False,Early Blight,Late Blight,0.9995,False
+Eblight (599).JPG,data/testing_data_real\Potato Early Blight\Eblight (599).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.95,False,Early Blight,Late Blight,0.9995,False
+Eblight (681).JPG,data/testing_data_real\Potato Early Blight\Eblight (681).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.94,False,Early Blight,Late Blight,0.9994,False
+Eblight (323).JPG,data/testing_data_real\Potato Early Blight\Eblight (323).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.94,False,Early Blight,Late Blight,0.9994,False
+Eblight (552).JPG,data/testing_data_real\Potato Early Blight\Eblight (552).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.94,False,Early Blight,Late Blight,0.9994,False
+Eblight (413).JPG,data/testing_data_real\Potato Early Blight\Eblight (413).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.94,False,Early Blight,Late Blight,0.9994,False
+Eblight (639).JPG,data/testing_data_real\Potato Early Blight\Eblight (639).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.93,False,Early Blight,Late Blight,0.9993000000000001,False
+Eblight (300).JPG,data/testing_data_real\Potato Early Blight\Eblight (300).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.93,False,Early Blight,Late Blight,0.9993000000000001,False
+Eblight (535).JPG,data/testing_data_real\Potato Early Blight\Eblight (535).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.93,False,Early Blight,Late Blight,0.9993000000000001,False
+Eblight (68).jpg,data/testing_data_real\Potato Early Blight\Eblight (68).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.93,False,Early Blight,Late Blight,0.9993000000000001,False
+Eblight (584).JPG,data/testing_data_real\Potato Early Blight\Eblight (584).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.92,False,Early Blight,Late Blight,0.9992,False
+Eblight (371).JPG,data/testing_data_real\Potato Early Blight\Eblight (371).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.91,False,Early Blight,Late Blight,0.9991,False
+LateBlight (695).JPG,data/testing_data_real\Potato Late Blight\LateBlight (695).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.91,False,Late Blight,Early Blight,0.9991,False
+Eblight (154).jpg,data/testing_data_real\Potato Early Blight\Eblight (154).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.91,False,Early Blight,Late Blight,0.9991,False
+Eblight (389).JPG,data/testing_data_real\Potato Early Blight\Eblight (389).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.91,False,Early Blight,Late Blight,0.9991,False
+Eblight (598).JPG,data/testing_data_real\Potato Early Blight\Eblight (598).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.9,False,Early Blight,Late Blight,0.9990000000000001,False
+Eblight (398).JPG,data/testing_data_real\Potato Early Blight\Eblight (398).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.9,False,Early Blight,Late Blight,0.9990000000000001,False
+Eblight (265).JPG,data/testing_data_real\Potato Early Blight\Eblight (265).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.9,False,Early Blight,Late Blight,0.9990000000000001,False
+Eblight (104).jpg,data/testing_data_real\Potato Early Blight\Eblight (104).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.89,False,Early Blight,Late Blight,0.9989,False
+Eblight (90).jpg,data/testing_data_real\Potato Early Blight\Eblight (90).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.89,False,Early Blight,Late Blight,0.9989,False
+IMG_20190710_114147.jpg,data/testing_data_real\Potato Early Blight\IMG_20190710_114147.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.88,False,Early Blight,Late Blight,0.9987999999999999,False
+Eblight (119).jpg,data/testing_data_real\Potato Early Blight\Eblight (119).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.88,False,Early Blight,Late Blight,0.9987999999999999,False
+Eblight (531).JPG,data/testing_data_real\Potato Early Blight\Eblight (531).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.88,False,Early Blight,Late Blight,0.9987999999999999,False
+Eblight (658).JPG,data/testing_data_real\Potato Early Blight\Eblight (658).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.88,False,Early Blight,Late Blight,0.9987999999999999,False
+Eblight (295).JPG,data/testing_data_real\Potato Early Blight\Eblight (295).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.87,False,Early Blight,Late Blight,0.9987,False
+Eblight (111).jpg,data/testing_data_real\Potato Early Blight\Eblight (111).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.87,False,Early Blight,Late Blight,0.9987,False
+Eblight (149).jpg,data/testing_data_real\Potato Early Blight\Eblight (149).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.87,False,Early Blight,Late Blight,0.9987,False
+Eblight (475).JPG,data/testing_data_real\Potato Early Blight\Eblight (475).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.87,False,Early Blight,Late Blight,0.9987,False
+LateBlight (775).JPG,data/testing_data_real\Potato Late Blight\LateBlight (775).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.87,False,Late Blight,Early Blight,0.9987,False
+Eblight (613).JPG,data/testing_data_real\Potato Early Blight\Eblight (613).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.86,False,Early Blight,Late Blight,0.9986,False
+Eblight (644).JPG,data/testing_data_real\Potato Early Blight\Eblight (644).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.85,False,Early Blight,Late Blight,0.9984999999999999,False
+Lateblight (1343).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1343).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.84,False,Late Blight,Early Blight,0.9984000000000001,False
+Lateblight (62).JPG,data/testing_data_real\Potato Late Blight\Lateblight (62).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.84,False,Late Blight,Early Blight,0.9984000000000001,False
+Eblight (354).JPG,data/testing_data_real\Potato Early Blight\Eblight (354).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.84,False,Early Blight,Late Blight,0.9984000000000001,False
+Eblight (662).JPG,data/testing_data_real\Potato Early Blight\Eblight (662).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.84,False,Early Blight,Late Blight,0.9984000000000001,False
+Eblight (192).jpg,data/testing_data_real\Potato Early Blight\Eblight (192).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.83,False,Early Blight,Late Blight,0.9983,False
+Eblight (588).JPG,data/testing_data_real\Potato Early Blight\Eblight (588).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.83,False,Early Blight,Late Blight,0.9983,False
+IMG_3420.JPG,data/testing_data_real\Potato Early Blight\IMG_3420.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.83,False,Early Blight,Late Blight,0.9983,False
+Eblight (67).jpg,data/testing_data_real\Potato Early Blight\Eblight (67).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.82,False,Early Blight,Late Blight,0.9982,False
+Eblight (452).JPG,data/testing_data_real\Potato Early Blight\Eblight (452).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.82,False,Early Blight,Late Blight,0.9982,False
+Eblight (288).JPG,data/testing_data_real\Potato Early Blight\Eblight (288).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.81,False,Early Blight,Late Blight,0.9981,False
+Eblight (252).JPG,data/testing_data_real\Potato Early Blight\Eblight (252).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.8,False,Early Blight,Late Blight,0.998,False
+Eblight (481).JPG,data/testing_data_real\Potato Early Blight\Eblight (481).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.79,False,Early Blight,Late Blight,0.9979,False
+Eblight (601).JPG,data/testing_data_real\Potato Early Blight\Eblight (601).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.79,False,Early Blight,Late Blight,0.9979,False
+IMG_20190712_120016.jpg,data/testing_data_real\Potato Early Blight\IMG_20190712_120016.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.79,False,Early Blight,Late Blight,0.9979,False
+Eblight (316).JPG,data/testing_data_real\Potato Early Blight\Eblight (316).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.78,False,Early Blight,Late Blight,0.9978,False
+Eblight (132).jpg,data/testing_data_real\Potato Early Blight\Eblight (132).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.78,False,Early Blight,Late Blight,0.9978,False
+Eblight (547).JPG,data/testing_data_real\Potato Early Blight\Eblight (547).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.78,False,Early Blight,Late Blight,0.9978,False
+Eblight (106).jpg,data/testing_data_real\Potato Early Blight\Eblight (106).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.77,False,Early Blight,Late Blight,0.9976999999999999,False
+Eblight (687).JPG,data/testing_data_real\Potato Early Blight\Eblight (687).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.77,False,Early Blight,Late Blight,0.9976999999999999,False
+Eblight (526).JPG,data/testing_data_real\Potato Early Blight\Eblight (526).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.77,False,Early Blight,Late Blight,0.9976999999999999,False
+Eblight (594).JPG,data/testing_data_real\Potato Early Blight\Eblight (594).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.76,False,Early Blight,Late Blight,0.9976,False
+Eblight (695).JPG,data/testing_data_real\Potato Early Blight\Eblight (695).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.76,False,Early Blight,Late Blight,0.9976,False
+Eblight (637).JPG,data/testing_data_real\Potato Early Blight\Eblight (637).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.76,False,Early Blight,Late Blight,0.9976,False
+Eblight (665).JPG,data/testing_data_real\Potato Early Blight\Eblight (665).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.76,False,Early Blight,Late Blight,0.9976,False
+Lateblight (1342).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1342).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.75,False,Late Blight,Early Blight,0.9975,False
+Lateblight (61).JPG,data/testing_data_real\Potato Late Blight\Lateblight (61).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.75,False,Late Blight,Early Blight,0.9975,False
+Eblight (208).jpg,data/testing_data_real\Potato Early Blight\Eblight (208).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.75,False,Early Blight,Late Blight,0.9975,False
+Eblight (107).jpg,data/testing_data_real\Potato Early Blight\Eblight (107).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.75,False,Early Blight,Late Blight,0.9975,False
+Eblight (12).jpg,data/testing_data_real\Potato Early Blight\Eblight (12).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.74,False,Early Blight,Late Blight,0.9974,False
+Eblight (268).JPG,data/testing_data_real\Potato Early Blight\Eblight (268).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.74,False,Early Blight,Late Blight,0.9974,False
+Eblight (634).JPG,data/testing_data_real\Potato Early Blight\Eblight (634).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.74,False,Early Blight,Late Blight,0.9974,False
+Eblight (141).jpg,data/testing_data_real\Potato Early Blight\Eblight (141).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.72,False,Early Blight,Late Blight,0.9972,False
+Eblight (578).JPG,data/testing_data_real\Potato Early Blight\Eblight (578).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.72,False,Early Blight,Late Blight,0.9972,False
+Eblight (284).JPG,data/testing_data_real\Potato Early Blight\Eblight (284).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.69,False,Early Blight,Late Blight,0.9969,False
+Eblight (582).JPG,data/testing_data_real\Potato Early Blight\Eblight (582).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.69,False,Early Blight,Late Blight,0.9969,False
+Eblight (301).JPG,data/testing_data_real\Potato Early Blight\Eblight (301).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.69,False,Early Blight,Late Blight,0.9969,False
+Eblight (614).JPG,data/testing_data_real\Potato Early Blight\Eblight (614).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.68,False,Early Blight,Late Blight,0.9968,False
+Eblight (638).JPG,data/testing_data_real\Potato Early Blight\Eblight (638).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.67,False,Early Blight,Late Blight,0.9967,False
+Eblight (434).JPG,data/testing_data_real\Potato Early Blight\Eblight (434).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.67,False,Early Blight,Late Blight,0.9967,False
+Eblight (698).JPG,data/testing_data_real\Potato Early Blight\Eblight (698).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.67,False,Early Blight,Late Blight,0.9967,False
+Eblight (286).JPG,data/testing_data_real\Potato Early Blight\Eblight (286).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.65,False,Early Blight,Late Blight,0.9965,False
+Eblight (676).JPG,data/testing_data_real\Potato Early Blight\Eblight (676).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.65,False,Early Blight,Late Blight,0.9965,False
+Eblight (696).JPG,data/testing_data_real\Potato Early Blight\Eblight (696).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.64,False,Early Blight,Late Blight,0.9964,False
+Eblight (4).jpg,data/testing_data_real\Potato Early Blight\Eblight (4).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.64,False,Early Blight,Late Blight,0.9964,False
+Eblight (530).JPG,data/testing_data_real\Potato Early Blight\Eblight (530).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.64,False,Early Blight,Late Blight,0.9964,False
+LateBlight (384).JPG,data/testing_data_real\Potato Late Blight\LateBlight (384).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.63,False,Late Blight,Early Blight,0.9963,False
+Eblight (694).JPG,data/testing_data_real\Potato Early Blight\Eblight (694).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.62,False,Early Blight,Late Blight,0.9962000000000001,False
+LateBlight (1025).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1025).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.61,False,Late Blight,Early Blight,0.9961,False
+Eblight (186).jpg,data/testing_data_real\Potato Early Blight\Eblight (186).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.61,False,Early Blight,Late Blight,0.9961,False
+Eblight (659).JPG,data/testing_data_real\Potato Early Blight\Eblight (659).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.61,False,Early Blight,Late Blight,0.9961,False
+Eblight (520).JPG,data/testing_data_real\Potato Early Blight\Eblight (520).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.61,False,Early Blight,Late Blight,0.9961,False
+Eblight (333).JPG,data/testing_data_real\Potato Early Blight\Eblight (333).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.59,False,Early Blight,Late Blight,0.9959,False
+Eblight (303).JPG,data/testing_data_real\Potato Early Blight\Eblight (303).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.59,False,Early Blight,Late Blight,0.9959,False
+Eblight (175).jpg,data/testing_data_real\Potato Early Blight\Eblight (175).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.59,False,Early Blight,Late Blight,0.9959,False
+Eblight (267).JPG,data/testing_data_real\Potato Early Blight\Eblight (267).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.58,False,Early Blight,Late Blight,0.9958,False
+Eblight (238).jpg,data/testing_data_real\Potato Early Blight\Eblight (238).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.58,False,Early Blight,Late Blight,0.9958,False
+Eblight (126).jpg,data/testing_data_real\Potato Early Blight\Eblight (126).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.58,False,Early Blight,Late Blight,0.9958,False
+Eblight (478).JPG,data/testing_data_real\Potato Early Blight\Eblight (478).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.58,False,Early Blight,Late Blight,0.9958,False
+Eblight (282).JPG,data/testing_data_real\Potato Early Blight\Eblight (282).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.58,False,Early Blight,Late Blight,0.9958,False
+Eblight (546).JPG,data/testing_data_real\Potato Early Blight\Eblight (546).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.58,False,Early Blight,Late Blight,0.9958,False
+Eblight (343).JPG,data/testing_data_real\Potato Early Blight\Eblight (343).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.56,False,Early Blight,Late Blight,0.9956,False
+Eblight (120).jpg,data/testing_data_real\Potato Early Blight\Eblight (120).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.55,False,Early Blight,Late Blight,0.9954999999999999,False
+Eblight (688).JPG,data/testing_data_real\Potato Early Blight\Eblight (688).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.55,False,Early Blight,Late Blight,0.9954999999999999,False
+Eblight (380).JPG,data/testing_data_real\Potato Early Blight\Eblight (380).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.55,False,Early Blight,Late Blight,0.9954999999999999,False
+Eblight (49).jpg,data/testing_data_real\Potato Early Blight\Eblight (49).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.54,False,Early Blight,Late Blight,0.9954000000000001,False
+Eblight (685).JPG,data/testing_data_real\Potato Early Blight\Eblight (685).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.54,False,Early Blight,Late Blight,0.9954000000000001,False
+IMG_3421.JPG,data/testing_data_real\Potato Early Blight\IMG_3421.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.53,False,Early Blight,Late Blight,0.9953,False
+Eblight (285).JPG,data/testing_data_real\Potato Early Blight\Eblight (285).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.52,False,Early Blight,Late Blight,0.9952,False
+Eblight (470).JPG,data/testing_data_real\Potato Early Blight\Eblight (470).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.52,False,Early Blight,Late Blight,0.9952,False
+Eblight (60).jpg,data/testing_data_real\Potato Early Blight\Eblight (60).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.51,False,Early Blight,Late Blight,0.9951000000000001,False
+Eblight (290).JPG,data/testing_data_real\Potato Early Blight\Eblight (290).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.5,False,Early Blight,Late Blight,0.995,False
+Eblight (430).JPG,data/testing_data_real\Potato Early Blight\Eblight (430).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.5,False,Early Blight,Late Blight,0.995,False
+Eblight (378).JPG,data/testing_data_real\Potato Early Blight\Eblight (378).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.49,False,Early Blight,Late Blight,0.9948999999999999,False
+Eblight (467).JPG,data/testing_data_real\Potato Early Blight\Eblight (467).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.46,False,Early Blight,Late Blight,0.9945999999999999,False
+Eblight (619).JPG,data/testing_data_real\Potato Early Blight\Eblight (619).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.45,False,Early Blight,Late Blight,0.9945,False
+Eblight (7).jpg,data/testing_data_real\Potato Early Blight\Eblight (7).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.44,False,Early Blight,Late Blight,0.9944,False
+Eblight (581).JPG,data/testing_data_real\Potato Early Blight\Eblight (581).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.44,False,Early Blight,Late Blight,0.9944,False
+Eblight (642).JPG,data/testing_data_real\Potato Early Blight\Eblight (642).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.44,False,Early Blight,Late Blight,0.9944,False
+Eblight (256).JPG,data/testing_data_real\Potato Early Blight\Eblight (256).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.43,False,Early Blight,Late Blight,0.9943000000000001,False
+Eblight (11).jpg,data/testing_data_real\Potato Early Blight\Eblight (11).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.41,False,Early Blight,Late Blight,0.9941,False
+Eblight (593).JPG,data/testing_data_real\Potato Early Blight\Eblight (593).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.41,False,Early Blight,Late Blight,0.9941,False
+Eblight (679).JPG,data/testing_data_real\Potato Early Blight\Eblight (679).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.39,False,Early Blight,Late Blight,0.9939,False
+Lateblight (1389).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1389).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.38,False,Late Blight,Early Blight,0.9937999999999999,False
+IMG_20190710_114206.jpg,data/testing_data_real\Potato Early Blight\IMG_20190710_114206.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.38,False,Early Blight,Late Blight,0.9937999999999999,False
+Lateblight (109).JPG,data/testing_data_real\Potato Late Blight\Lateblight (109).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.38,False,Late Blight,Early Blight,0.9937999999999999,False
+Eblight (583).JPG,data/testing_data_real\Potato Early Blight\Eblight (583).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.36,False,Early Blight,Late Blight,0.9936,False
+A late blight (18).jpg,data/testing_data_real\Potato Late Blight\A late blight (18).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.35,False,Late Blight,Early Blight,0.9934999999999999,False
+Eblight (50).jpg,data/testing_data_real\Potato Early Blight\Eblight (50).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.34,False,Early Blight,Late Blight,0.9934000000000001,False
+Eblight (501).JPG,data/testing_data_real\Potato Early Blight\Eblight (501).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.32,False,Early Blight,Late Blight,0.9932,False
+Eblight (190).jpg,data/testing_data_real\Potato Early Blight\Eblight (190).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.32,False,Early Blight,Late Blight,0.9932,False
+Eblight (130).jpg,data/testing_data_real\Potato Early Blight\Eblight (130).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.32,False,Early Blight,Late Blight,0.9932,False
+Eblight (142).jpg,data/testing_data_real\Potato Early Blight\Eblight (142).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.31,False,Early Blight,Late Blight,0.9931,False
+Eblight (656).JPG,data/testing_data_real\Potato Early Blight\Eblight (656).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.31,False,Early Blight,Late Blight,0.9931,False
+Eblight (551).JPG,data/testing_data_real\Potato Early Blight\Eblight (551).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.31,False,Early Blight,Late Blight,0.9931,False
+Eblight (368).JPG,data/testing_data_real\Potato Early Blight\Eblight (368).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.31,False,Early Blight,Late Blight,0.9931,False
+Eblight (261).JPG,data/testing_data_real\Potato Early Blight\Eblight (261).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.29,False,Early Blight,Late Blight,0.9929000000000001,False
+Eblight (135).jpg,data/testing_data_real\Potato Early Blight\Eblight (135).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.26,False,Early Blight,Late Blight,0.9926,False
+Eblight (553).JPG,data/testing_data_real\Potato Early Blight\Eblight (553).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.26,False,Early Blight,Late Blight,0.9926,False
+LateBlight (594).JPG,data/testing_data_real\Potato Late Blight\LateBlight (594).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.25,False,Late Blight,Early Blight,0.9925,False
+LateBlight (243).JPG,data/testing_data_real\Potato Late Blight\LateBlight (243).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.25,False,Late Blight,Early Blight,0.9925,False
+Eblight (496).JPG,data/testing_data_real\Potato Early Blight\Eblight (496).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.24,False,Early Blight,Late Blight,0.9924,False
+LateBlight (374).JPG,data/testing_data_real\Potato Late Blight\LateBlight (374).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.24,False,Late Blight,Early Blight,0.9924,False
+Eblight (235).jpg,data/testing_data_real\Potato Early Blight\Eblight (235).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.23,False,Early Blight,Late Blight,0.9923000000000001,False
+Eblight (165).jpg,data/testing_data_real\Potato Early Blight\Eblight (165).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.23,False,Early Blight,Late Blight,0.9923000000000001,False
+Eblight (382).JPG,data/testing_data_real\Potato Early Blight\Eblight (382).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.22,False,Early Blight,Late Blight,0.9922,False
+IMG_3342.JPG,data/testing_data_real\Potato Early Blight\IMG_3342.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.19,False,Early Blight,Late Blight,0.9919,False
+Eblight (381).JPG,data/testing_data_real\Potato Early Blight\Eblight (381).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.17,False,Early Blight,Late Blight,0.9917,False
+Eblight (668).JPG,data/testing_data_real\Potato Early Blight\Eblight (668).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.13,False,Early Blight,Late Blight,0.9913,False
+Eblight (442).JPG,data/testing_data_real\Potato Early Blight\Eblight (442).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.11,False,Early Blight,Late Blight,0.9911,False
+Eblight (54).jpg,data/testing_data_real\Potato Early Blight\Eblight (54).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.09,False,Early Blight,Late Blight,0.9909,False
+Eblight (661).JPG,data/testing_data_real\Potato Early Blight\Eblight (661).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.08,False,Early Blight,Late Blight,0.9908,False
+Eblight (680).JPG,data/testing_data_real\Potato Early Blight\Eblight (680).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.06,False,Early Blight,Late Blight,0.9906,False
+Eblight (366).JPG,data/testing_data_real\Potato Early Blight\Eblight (366).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.06,False,Early Blight,Late Blight,0.9906,False
+Eblight (652).JPG,data/testing_data_real\Potato Early Blight\Eblight (652).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.05,False,Early Blight,Late Blight,0.9904999999999999,False
+Eblight (675).JPG,data/testing_data_real\Potato Early Blight\Eblight (675).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.04,False,Early Blight,Late Blight,0.9904000000000001,False
+Eblight (246).jpg,data/testing_data_real\Potato Early Blight\Eblight (246).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.04,False,Early Blight,Late Blight,0.9904000000000001,False
+LateBlight (357).JPG,data/testing_data_real\Potato Late Blight\LateBlight (357).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.03,False,Late Blight,Early Blight,0.9903,False
+Eblight (611).JPG,data/testing_data_real\Potato Early Blight\Eblight (611).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.03,False,Early Blight,Late Blight,0.9903,False
+Eblight (448).JPG,data/testing_data_real\Potato Early Blight\Eblight (448).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.03,False,Early Blight,Late Blight,0.9903,False
+LateBlight (7).JPG,data/testing_data_real\Potato Late Blight\LateBlight (7).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.02,False,Late Blight,Early Blight,0.9902,False
+LateBlight (1288).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1288).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,99.02,False,Late Blight,Early Blight,0.9902,False
+Eblight (280).JPG,data/testing_data_real\Potato Early Blight\Eblight (280).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,99.02,False,Early Blight,Late Blight,0.9902,False
+Eblight (697).JPG,data/testing_data_real\Potato Early Blight\Eblight (697).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.98,False,Early Blight,Late Blight,0.9898,False
+Eblight (351).JPG,data/testing_data_real\Potato Early Blight\Eblight (351).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.98,False,Early Blight,Late Blight,0.9898,False
+Eblight (476).JPG,data/testing_data_real\Potato Early Blight\Eblight (476).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.91,False,Early Blight,Late Blight,0.9891,False
+Eblight (143).jpg,data/testing_data_real\Potato Early Blight\Eblight (143).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.89,False,Early Blight,Late Blight,0.9889,False
+Eblight (363).JPG,data/testing_data_real\Potato Early Blight\Eblight (363).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.89,False,Early Blight,Late Blight,0.9889,False
+Eblight (554).JPG,data/testing_data_real\Potato Early Blight\Eblight (554).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.88,False,Early Blight,Late Blight,0.9887999999999999,False
+Eblight (483).JPG,data/testing_data_real\Potato Early Blight\Eblight (483).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.88,False,Early Blight,Late Blight,0.9887999999999999,False
+Eblight (528).JPG,data/testing_data_real\Potato Early Blight\Eblight (528).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.87,False,Early Blight,Late Blight,0.9887,False
+Eblight (63).jpg,data/testing_data_real\Potato Early Blight\Eblight (63).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.86,False,Early Blight,Late Blight,0.9886,False
+Eblight (436).JPG,data/testing_data_real\Potato Early Blight\Eblight (436).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.86,False,Early Blight,Late Blight,0.9886,False
+Eblight (513).JPG,data/testing_data_real\Potato Early Blight\Eblight (513).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.86,False,Early Blight,Late Blight,0.9886,False
+S Late blight (8).JPG,data/testing_data_real\Potato Late Blight\S Late blight (8).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,98.82,False,Late Blight,Healthy,0.9882,False
+Eblight (213).jpg,data/testing_data_real\Potato Early Blight\Eblight (213).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.82,False,Early Blight,Late Blight,0.9882,False
+Eblight (437).JPG,data/testing_data_real\Potato Early Blight\Eblight (437).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.82,False,Early Blight,Late Blight,0.9882,False
+Eblight (590).JPG,data/testing_data_real\Potato Early Blight\Eblight (590).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.8,False,Early Blight,Late Blight,0.988,False
+Eblight (109).jpg,data/testing_data_real\Potato Early Blight\Eblight (109).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.79,False,Early Blight,Late Blight,0.9879000000000001,False
+Eblight (181).jpg,data/testing_data_real\Potato Early Blight\Eblight (181).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.79,False,Early Blight,Late Blight,0.9879000000000001,False
+Eblight (293).JPG,data/testing_data_real\Potato Early Blight\Eblight (293).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.79,False,Early Blight,Late Blight,0.9879000000000001,False
+Eblight (603).JPG,data/testing_data_real\Potato Early Blight\Eblight (603).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.78,False,Early Blight,Late Blight,0.9878,False
+Eblight (66).jpg,data/testing_data_real\Potato Early Blight\Eblight (66).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.76,False,Early Blight,Late Blight,0.9876,False
+Eblight (669).JPG,data/testing_data_real\Potato Early Blight\Eblight (669).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.76,False,Early Blight,Late Blight,0.9876,False
+Eblight (692).JPG,data/testing_data_real\Potato Early Blight\Eblight (692).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.72,False,Early Blight,Late Blight,0.9872,False
+Eblight (275).JPG,data/testing_data_real\Potato Early Blight\Eblight (275).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.7,False,Early Blight,Late Blight,0.987,False
+Eblight (163).jpg,data/testing_data_real\Potato Early Blight\Eblight (163).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.67,False,Early Blight,Late Blight,0.9867,False
+LateBlight (693).JPG,data/testing_data_real\Potato Late Blight\LateBlight (693).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.67,False,Late Blight,Early Blight,0.9867,False
+Eblight (294).JPG,data/testing_data_real\Potato Early Blight\Eblight (294).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.62,False,Early Blight,Late Blight,0.9862000000000001,False
+LateBlight (1075).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1075).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.61,False,Late Blight,Early Blight,0.9861,False
+Late blight (77).jpg,data/testing_data_real\Potato Late Blight\Late blight (77).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.59,False,Late Blight,Early Blight,0.9859,False
+Eblight (620).JPG,data/testing_data_real\Potato Early Blight\Eblight (620).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.58,False,Early Blight,Late Blight,0.9858,False
+LateBlight (172).JPG,data/testing_data_real\Potato Late Blight\LateBlight (172).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.55,False,Late Blight,Early Blight,0.9854999999999999,False
+Eblight (193).jpg,data/testing_data_real\Potato Early Blight\Eblight (193).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.55,False,Early Blight,Late Blight,0.9854999999999999,False
+LateBlight (1452).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1452).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.55,False,Late Blight,Early Blight,0.9854999999999999,False
+Eblight (242).jpg,data/testing_data_real\Potato Early Blight\Eblight (242).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.53,False,Early Blight,Late Blight,0.9853000000000001,False
+Eblight (70).jpg,data/testing_data_real\Potato Early Blight\Eblight (70).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.49,False,Early Blight,Late Blight,0.9849,False
+Eblight (541).JPG,data/testing_data_real\Potato Early Blight\Eblight (541).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.48,False,Early Blight,Late Blight,0.9848,False
+Eblight (62).jpg,data/testing_data_real\Potato Early Blight\Eblight (62).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.4,False,Early Blight,Late Blight,0.9840000000000001,False
+Eblight (646).JPG,data/testing_data_real\Potato Early Blight\Eblight (646).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.34,False,Early Blight,Late Blight,0.9834,False
+Eblight (703).JPG,data/testing_data_real\Potato Early Blight\Eblight (703).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.31,False,Early Blight,Late Blight,0.9831,False
+Eblight (391).JPG,data/testing_data_real\Potato Early Blight\Eblight (391).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.3,False,Early Blight,Late Blight,0.983,False
+Eblight (503).JPG,data/testing_data_real\Potato Early Blight\Eblight (503).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.29,False,Early Blight,Late Blight,0.9829000000000001,False
+Late blight (76).jpg,data/testing_data_real\Potato Late Blight\Late blight (76).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.28,False,Late Blight,Early Blight,0.9828,False
+Eblight (572).JPG,data/testing_data_real\Potato Early Blight\Eblight (572).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.27,False,Early Blight,Late Blight,0.9826999999999999,False
+Eblight (332).JPG,data/testing_data_real\Potato Early Blight\Eblight (332).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.24,False,Early Blight,Late Blight,0.9823999999999999,False
+Eblight (597).JPG,data/testing_data_real\Potato Early Blight\Eblight (597).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.23,False,Early Blight,Late Blight,0.9823000000000001,False
+Eblight (574).JPG,data/testing_data_real\Potato Early Blight\Eblight (574).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.21,False,Early Blight,Late Blight,0.9821,False
+Eblight (89).jpg,data/testing_data_real\Potato Early Blight\Eblight (89).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.2,False,Early Blight,Late Blight,0.982,False
+Eblight (249).jpg,data/testing_data_real\Potato Early Blight\Eblight (249).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.19,False,Early Blight,Late Blight,0.9819,False
+Eblight (299).JPG,data/testing_data_real\Potato Early Blight\Eblight (299).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.16,False,Early Blight,Late Blight,0.9815999999999999,False
+LateBlight (694).JPG,data/testing_data_real\Potato Late Blight\LateBlight (694).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,98.15,False,Late Blight,Early Blight,0.9815,False
+Eblight (91).jpg,data/testing_data_real\Potato Early Blight\Eblight (91).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.15,False,Early Blight,Late Blight,0.9815,False
+Eblight (287).JPG,data/testing_data_real\Potato Early Blight\Eblight (287).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.13,False,Early Blight,Late Blight,0.9813,False
+Eblight (683).JPG,data/testing_data_real\Potato Early Blight\Eblight (683).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.12,False,Early Blight,Late Blight,0.9812000000000001,False
+Eblight (159).jpg,data/testing_data_real\Potato Early Blight\Eblight (159).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.08,False,Early Blight,Late Blight,0.9808,False
+Eblight (411).JPG,data/testing_data_real\Potato Early Blight\Eblight (411).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.05,False,Early Blight,Late Blight,0.9804999999999999,False
+IMG_3457.JPG,data/testing_data_real\Potato Early Blight\IMG_3457.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.05,False,Early Blight,Late Blight,0.9804999999999999,False
+Eblight (266).JPG,data/testing_data_real\Potato Early Blight\Eblight (266).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.03,False,Early Blight,Late Blight,0.9803000000000001,False
+Eblight (369).JPG,data/testing_data_real\Potato Early Blight\Eblight (369).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,98.01,False,Early Blight,Late Blight,0.9801000000000001,False
+Eblight (370).JPG,data/testing_data_real\Potato Early Blight\Eblight (370).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.99,False,Early Blight,Late Blight,0.9799,False
+Eblight (606).JPG,data/testing_data_real\Potato Early Blight\Eblight (606).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.96,False,Early Blight,Late Blight,0.9795999999999999,False
+Eblight (538).JPG,data/testing_data_real\Potato Early Blight\Eblight (538).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.93,False,Early Blight,Late Blight,0.9793000000000001,False
+Eblight (291).JPG,data/testing_data_real\Potato Early Blight\Eblight (291).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.84,False,Early Blight,Late Blight,0.9784,False
+Eblight (18).jpg,data/testing_data_real\Potato Early Blight\Eblight (18).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.82,False,Early Blight,Late Blight,0.9782,False
+Eblight (203).jpg,data/testing_data_real\Potato Early Blight\Eblight (203).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.78,False,Early Blight,Late Blight,0.9778,False
+Eblight (511).JPG,data/testing_data_real\Potato Early Blight\Eblight (511).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.77,False,Early Blight,Late Blight,0.9777,False
+Eblight (605).JPG,data/testing_data_real\Potato Early Blight\Eblight (605).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.77,False,Early Blight,Late Blight,0.9777,False
+Eblight (527).JPG,data/testing_data_real\Potato Early Blight\Eblight (527).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.72,False,Early Blight,Late Blight,0.9772,False
+Eblight (331).JPG,data/testing_data_real\Potato Early Blight\Eblight (331).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.72,False,Early Blight,Late Blight,0.9772,False
+S Late blight (7).JPG,data/testing_data_real\Potato Late Blight\S Late blight (7).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,97.61,False,Late Blight,Healthy,0.9761,False
+Eblight (630).JPG,data/testing_data_real\Potato Early Blight\Eblight (630).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.6,False,Early Blight,Late Blight,0.976,False
+Eblight (140).jpg,data/testing_data_real\Potato Early Blight\Eblight (140).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.58,False,Early Blight,Late Blight,0.9758,False
+Healthy (18).JPG,data/testing_data_real\Potato Healthy Leaves\Healthy (18).JPG,Potato Healthy Leaves,Potato___healthy,Potato___Late_blight,97.56,False,Healthy,Late Blight,0.9756,False
+Eblight (330).JPG,data/testing_data_real\Potato Early Blight\Eblight (330).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.55,False,Early Blight,Late Blight,0.9754999999999999,False
+Eblight (313).JPG,data/testing_data_real\Potato Early Blight\Eblight (313).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.54,False,Early Blight,Late Blight,0.9754,False
+Eblight (636).JPG,data/testing_data_real\Potato Early Blight\Eblight (636).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.53,False,Early Blight,Late Blight,0.9753000000000001,False
+Eblight (617).JPG,data/testing_data_real\Potato Early Blight\Eblight (617).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.52,False,Early Blight,Late Blight,0.9752,False
+Eblight (486).JPG,data/testing_data_real\Potato Early Blight\Eblight (486).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.49,False,Early Blight,Late Blight,0.9749,False
+S Late blight (122).JPG,data/testing_data_real\Potato Late Blight\S Late blight (122).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,97.49,False,Late Blight,Early Blight,0.9749,False
+Eblight (629).JPG,data/testing_data_real\Potato Early Blight\Eblight (629).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.46,False,Early Blight,Late Blight,0.9745999999999999,False
+Eblight (641).JPG,data/testing_data_real\Potato Early Blight\Eblight (641).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.44,False,Early Blight,Late Blight,0.9743999999999999,False
+Eblight (72).jpg,data/testing_data_real\Potato Early Blight\Eblight (72).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.43,False,Early Blight,Late Blight,0.9743,False
+Eblight (489).JPG,data/testing_data_real\Potato Early Blight\Eblight (489).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.33,False,Early Blight,Late Blight,0.9732999999999999,False
+IMG_20190711_114647.jpg,data/testing_data_real\Potato Early Blight\IMG_20190711_114647.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.15,False,Early Blight,Late Blight,0.9715,False
+Eblight (210).jpg,data/testing_data_real\Potato Early Blight\Eblight (210).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.14,False,Early Blight,Late Blight,0.9714,False
+Eblight (360).JPG,data/testing_data_real\Potato Early Blight\Eblight (360).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.08,False,Early Blight,Late Blight,0.9708,False
+Eblight (412).JPG,data/testing_data_real\Potato Early Blight\Eblight (412).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.05,False,Early Blight,Late Blight,0.9704999999999999,False
+Eblight (682).JPG,data/testing_data_real\Potato Early Blight\Eblight (682).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,97.02,False,Early Blight,Late Blight,0.9702,False
+Lateblight (157).JPG,data/testing_data_real\Potato Late Blight\Lateblight (157).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,97.0,False,Late Blight,Early Blight,0.97,False
+Lateblight (1437).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1437).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,97.0,False,Late Blight,Early Blight,0.97,False
+Eblight (657).JPG,data/testing_data_real\Potato Early Blight\Eblight (657).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.97,False,Early Blight,Late Blight,0.9697,False
+Eblight (103).jpg,data/testing_data_real\Potato Early Blight\Eblight (103).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.9,False,Early Blight,Late Blight,0.9690000000000001,False
+Eblight (114).jpg,data/testing_data_real\Potato Early Blight\Eblight (114).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.9,False,Early Blight,Late Blight,0.9690000000000001,False
+Eblight (565).JPG,data/testing_data_real\Potato Early Blight\Eblight (565).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.86,False,Early Blight,Late Blight,0.9686,False
+Eblight (622).JPG,data/testing_data_real\Potato Early Blight\Eblight (622).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.79,False,Early Blight,Late Blight,0.9679000000000001,False
+Eblight (544).JPG,data/testing_data_real\Potato Early Blight\Eblight (544).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.75,False,Early Blight,Late Blight,0.9675,False
+Eblight (425).JPG,data/testing_data_real\Potato Early Blight\Eblight (425).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.73,False,Early Blight,Late Blight,0.9673,False
+Lateblight (1344).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1344).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,96.72,False,Late Blight,Early Blight,0.9672,False
+Lateblight (63).JPG,data/testing_data_real\Potato Late Blight\Lateblight (63).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,96.72,False,Late Blight,Early Blight,0.9672,False
+Eblight (269).JPG,data/testing_data_real\Potato Early Blight\Eblight (269).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.7,False,Early Blight,Late Blight,0.9670000000000001,False
+Eblight (21).jpg,data/testing_data_real\Potato Early Blight\Eblight (21).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.7,False,Early Blight,Late Blight,0.9670000000000001,False
+IMG_20190710_114348.jpg,data/testing_data_real\Potato Early Blight\IMG_20190710_114348.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.64,False,Early Blight,Late Blight,0.9664,False
+LateBlight (1316).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1316).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,96.58,False,Late Blight,Early Blight,0.9658,False
+LateBlight (35).JPG,data/testing_data_real\Potato Late Blight\LateBlight (35).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,96.58,False,Late Blight,Early Blight,0.9658,False
+LateBlight (1083).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1083).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,96.54,False,Late Blight,Early Blight,0.9654,False
+Eblight (516).JPG,data/testing_data_real\Potato Early Blight\Eblight (516).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.52,False,Early Blight,Late Blight,0.9652,False
+Eblight (127).jpg,data/testing_data_real\Potato Early Blight\Eblight (127).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.45,False,Early Blight,Late Blight,0.9645,False
+Eblight (64).jpg,data/testing_data_real\Potato Early Blight\Eblight (64).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.43,False,Early Blight,Late Blight,0.9643,False
+Eblight (564).JPG,data/testing_data_real\Potato Early Blight\Eblight (564).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.41,False,Early Blight,Late Blight,0.9641,False
+Eblight (678).JPG,data/testing_data_real\Potato Early Blight\Eblight (678).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.29,False,Early Blight,Late Blight,0.9629000000000001,False
+Eblight (234).jpg,data/testing_data_real\Potato Early Blight\Eblight (234).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.28,False,Early Blight,Late Blight,0.9628,False
+Eblight (150).jpg,data/testing_data_real\Potato Early Blight\Eblight (150).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.23,False,Early Blight,Late Blight,0.9623,False
+Eblight (405).JPG,data/testing_data_real\Potato Early Blight\Eblight (405).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.2,False,Early Blight,Late Blight,0.9620000000000001,False
+Eblight (134).jpg,data/testing_data_real\Potato Early Blight\Eblight (134).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,96.12,False,Early Blight,Late Blight,0.9612,False
+S Late blight (91).JPG,data/testing_data_real\Potato Late Blight\S Late blight (91).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,96.11,False,Late Blight,Early Blight,0.9611,False
+Eblight (53).jpg,data/testing_data_real\Potato Early Blight\Eblight (53).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.99,False,Early Blight,Late Blight,0.9599,False
+Eblight (416).JPG,data/testing_data_real\Potato Early Blight\Eblight (416).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.94,False,Early Blight,Late Blight,0.9594,False
+Eblight (255).JPG,data/testing_data_real\Potato Early Blight\Eblight (255).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,95.94,False,Early Blight,Healthy,0.9594,False
+LateBlight (1258).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1258).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.93,False,Late Blight,Early Blight,0.9593,False
+Eblight (153).jpg,data/testing_data_real\Potato Early Blight\Eblight (153).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.92,False,Early Blight,Late Blight,0.9592,False
+Eblight (218).jpg,data/testing_data_real\Potato Early Blight\Eblight (218).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.91,False,Early Blight,Late Blight,0.9591,False
+Eblight (390).JPG,data/testing_data_real\Potato Early Blight\Eblight (390).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.91,False,Early Blight,Late Blight,0.9591,False
+Eblight (75).jpg,data/testing_data_real\Potato Early Blight\Eblight (75).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.91,False,Early Blight,Late Blight,0.9591,False
+Eblight (373).JPG,data/testing_data_real\Potato Early Blight\Eblight (373).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.82,False,Early Blight,Late Blight,0.9581999999999999,False
+Eblight (474).JPG,data/testing_data_real\Potato Early Blight\Eblight (474).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.8,False,Early Blight,Late Blight,0.958,False
+Eblight (477).JPG,data/testing_data_real\Potato Early Blight\Eblight (477).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.76,False,Early Blight,Late Blight,0.9576,False
+Eblight (432).JPG,data/testing_data_real\Potato Early Blight\Eblight (432).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.75,False,Early Blight,Late Blight,0.9575,False
+Eblight (498).JPG,data/testing_data_real\Potato Early Blight\Eblight (498).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.75,False,Early Blight,Late Blight,0.9575,False
+Eblight (586).JPG,data/testing_data_real\Potato Early Blight\Eblight (586).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,95.72,False,Early Blight,Healthy,0.9571999999999999,False
+Eblight (274).JPG,data/testing_data_real\Potato Early Blight\Eblight (274).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.71,False,Early Blight,Late Blight,0.9571,False
+Eblight (98).jpg,data/testing_data_real\Potato Early Blight\Eblight (98).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.65,False,Early Blight,Late Blight,0.9565,False
+LateBlight (1049).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1049).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.62,False,Late Blight,Early Blight,0.9562,False
+Eblight (666).JPG,data/testing_data_real\Potato Early Blight\Eblight (666).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.6,False,Early Blight,Late Blight,0.956,False
+Eblight (456).JPG,data/testing_data_real\Potato Early Blight\Eblight (456).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.59,False,Early Blight,Late Blight,0.9559000000000001,False
+Lateblight (48).JPG,data/testing_data_real\Potato Late Blight\Lateblight (48).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.49,False,Late Blight,Early Blight,0.9549,False
+Lateblight (1329).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1329).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.49,False,Late Blight,Early Blight,0.9549,False
+Eblight (385).JPG,data/testing_data_real\Potato Early Blight\Eblight (385).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.37,False,Early Blight,Late Blight,0.9537,False
+Eblight (443).JPG,data/testing_data_real\Potato Early Blight\Eblight (443).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.36,False,Early Blight,Late Blight,0.9536,False
+LateBlight (1191).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1191).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.35,False,Late Blight,Early Blight,0.9534999999999999,False
+Eblight (338).JPG,data/testing_data_real\Potato Early Blight\Eblight (338).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.33,False,Early Blight,Late Blight,0.9533,False
+LateBlight (778).JPG,data/testing_data_real\Potato Late Blight\LateBlight (778).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.3,False,Late Blight,Early Blight,0.953,False
+Lateblight (1404).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1404).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.22,False,Late Blight,Early Blight,0.9521999999999999,False
+Lateblight (124).JPG,data/testing_data_real\Potato Late Blight\Lateblight (124).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.22,False,Late Blight,Early Blight,0.9521999999999999,False
+Eblight (367).JPG,data/testing_data_real\Potato Early Blight\Eblight (367).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.19,False,Early Blight,Late Blight,0.9519,False
+Eblight (355).JPG,data/testing_data_real\Potato Early Blight\Eblight (355).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.17,False,Early Blight,Late Blight,0.9517,False
+LateBlight (777).JPG,data/testing_data_real\Potato Late Blight\LateBlight (777).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.12,False,Late Blight,Early Blight,0.9512,False
+LateBlight (431).JPG,data/testing_data_real\Potato Late Blight\LateBlight (431).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.12,False,Late Blight,Early Blight,0.9512,False
+Eblight (118).jpg,data/testing_data_real\Potato Early Blight\Eblight (118).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,95.1,False,Early Blight,Late Blight,0.951,False
+Lateblight (153).JPG,data/testing_data_real\Potato Late Blight\Lateblight (153).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.05,False,Late Blight,Early Blight,0.9505,False
+Lateblight (1433).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1433).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.05,False,Late Blight,Early Blight,0.9505,False
+LateBlight (484).JPG,data/testing_data_real\Potato Late Blight\LateBlight (484).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.04,False,Late Blight,Early Blight,0.9504,False
+LateBlight (717).JPG,data/testing_data_real\Potato Late Blight\LateBlight (717).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,95.01,False,Late Blight,Early Blight,0.9501000000000001,False
+LateBlight (1132).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1132).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.97,False,Late Blight,Early Blight,0.9497,False
+Eblight (563).JPG,data/testing_data_real\Potato Early Blight\Eblight (563).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.97,False,Early Blight,Late Blight,0.9497,False
+LateBlight (779).JPG,data/testing_data_real\Potato Late Blight\LateBlight (779).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.82,False,Late Blight,Early Blight,0.9481999999999999,False
+LateBlight (923).JPG,data/testing_data_real\Potato Late Blight\LateBlight (923).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.8,False,Late Blight,Early Blight,0.948,False
+Eblight (185).jpg,data/testing_data_real\Potato Early Blight\Eblight (185).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.78,False,Early Blight,Late Blight,0.9478,False
+Eblight (446).JPG,data/testing_data_real\Potato Early Blight\Eblight (446).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.68,False,Early Blight,Late Blight,0.9468000000000001,False
+Eblight (57).jpg,data/testing_data_real\Potato Early Blight\Eblight (57).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.65,False,Early Blight,Late Blight,0.9465,False
+Eblight (426).JPG,data/testing_data_real\Potato Early Blight\Eblight (426).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.65,False,Early Blight,Late Blight,0.9465,False
+S Late blight (119).JPG,data/testing_data_real\Potato Late Blight\S Late blight (119).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,94.64,False,Late Blight,Healthy,0.9464,False
+Eblight (623).JPG,data/testing_data_real\Potato Early Blight\Eblight (623).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.55,False,Early Blight,Late Blight,0.9455,False
+Eblight (262).JPG,data/testing_data_real\Potato Early Blight\Eblight (262).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.49,False,Early Blight,Late Blight,0.9449,False
+Eblight (297).JPG,data/testing_data_real\Potato Early Blight\Eblight (297).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.48,False,Early Blight,Late Blight,0.9448000000000001,False
+Eblight (440).JPG,data/testing_data_real\Potato Early Blight\Eblight (440).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.48,False,Early Blight,Late Blight,0.9448000000000001,False
+Eblight (618).JPG,data/testing_data_real\Potato Early Blight\Eblight (618).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.42,False,Early Blight,Late Blight,0.9442,False
+Eblight (410).JPG,data/testing_data_real\Potato Early Blight\Eblight (410).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.41,False,Early Blight,Late Blight,0.9440999999999999,False
+Eblight (450).JPG,data/testing_data_real\Potato Early Blight\Eblight (450).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.4,False,Early Blight,Late Blight,0.9440000000000001,False
+Lateblight (1346).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1346).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.34,False,Late Blight,Early Blight,0.9434,False
+Lateblight (65).JPG,data/testing_data_real\Potato Late Blight\Lateblight (65).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.34,False,Late Blight,Early Blight,0.9434,False
+Eblight (670).JPG,data/testing_data_real\Potato Early Blight\Eblight (670).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.3,False,Early Blight,Late Blight,0.943,False
+IMG_20190712_122035.jpg,data/testing_data_real\Potato Early Blight\IMG_20190712_122035.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.28,False,Early Blight,Late Blight,0.9428,False
+IMG_20190712_115824.jpg,data/testing_data_real\Potato Early Blight\IMG_20190712_115824.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.28,False,Early Blight,Late Blight,0.9428,False
+LateBlight (1290).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1290).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.27,False,Late Blight,Early Blight,0.9427,False
+LateBlight (9).JPG,data/testing_data_real\Potato Late Blight\LateBlight (9).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.27,False,Late Blight,Early Blight,0.9427,False
+LateBlight (30).JPG,data/testing_data_real\Potato Late Blight\LateBlight (30).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,94.2,False,Late Blight,Healthy,0.9420000000000001,False
+LateBlight (1311).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1311).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,94.2,False,Late Blight,Healthy,0.9420000000000001,False
+Eblight (558).JPG,data/testing_data_real\Potato Early Blight\Eblight (558).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,94.1,False,Early Blight,Healthy,0.941,False
+LateBlight (780).JPG,data/testing_data_real\Potato Late Blight\LateBlight (780).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.08,False,Late Blight,Early Blight,0.9408,False
+Eblight (37).jpg,data/testing_data_real\Potato Early Blight\Eblight (37).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.05,False,Early Blight,Late Blight,0.9405,False
+Eblight (600).JPG,data/testing_data_real\Potato Early Blight\Eblight (600).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.03,False,Early Blight,Late Blight,0.9403,False
+LateBlight (319).JPG,data/testing_data_real\Potato Late Blight\LateBlight (319).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.0,False,Late Blight,Early Blight,0.94,False
+LateBlight (670).JPG,data/testing_data_real\Potato Late Blight\LateBlight (670).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,94.0,False,Late Blight,Early Blight,0.94,False
+Eblight (677).JPG,data/testing_data_real\Potato Early Blight\Eblight (677).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,94.0,False,Early Blight,Late Blight,0.94,False
+LateBlight (373).JPG,data/testing_data_real\Potato Late Blight\LateBlight (373).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.94,False,Late Blight,Early Blight,0.9394,False
+LateBlight (372).JPG,data/testing_data_real\Potato Late Blight\LateBlight (372).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.93,False,Late Blight,Early Blight,0.9393,False
+Eblight (699).JPG,data/testing_data_real\Potato Early Blight\Eblight (699).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.88,False,Early Blight,Late Blight,0.9388,False
+Eblight (227).jpg,data/testing_data_real\Potato Early Blight\Eblight (227).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.82,False,Early Blight,Late Blight,0.9381999999999999,False
+LateBlight (531).JPG,data/testing_data_real\Potato Late Blight\LateBlight (531).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,93.79,False,Late Blight,Healthy,0.9379000000000001,False
+Eblight (289).JPG,data/testing_data_real\Potato Early Blight\Eblight (289).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.79,False,Early Blight,Late Blight,0.9379000000000001,False
+IMG_3449.JPG,data/testing_data_real\Potato Early Blight\IMG_3449.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.73,False,Early Blight,Late Blight,0.9373,False
+IMG_20190711_114620.jpg,data/testing_data_real\Potato Early Blight\IMG_20190711_114620.jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.68,False,Early Blight,Late Blight,0.9368000000000001,False
+Eblight (480).JPG,data/testing_data_real\Potato Early Blight\Eblight (480).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.49,False,Early Blight,Late Blight,0.9349,False
+Eblight (672).JPG,data/testing_data_real\Potato Early Blight\Eblight (672).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.47,False,Early Blight,Late Blight,0.9347,False
+Eblight (144).jpg,data/testing_data_real\Potato Early Blight\Eblight (144).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.42,False,Early Blight,Late Blight,0.9342,False
+Eblight (171).jpg,data/testing_data_real\Potato Early Blight\Eblight (171).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.35,False,Early Blight,Late Blight,0.9335,False
+LateBlight (179).JPG,data/testing_data_real\Potato Late Blight\LateBlight (179).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.3,False,Late Blight,Early Blight,0.9329999999999999,False
+LateBlight (1459).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1459).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.3,False,Late Blight,Early Blight,0.9329999999999999,False
+Eblight (417).JPG,data/testing_data_real\Potato Early Blight\Eblight (417).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.27,False,Early Blight,Late Blight,0.9327,False
+Eblight (377).JPG,data/testing_data_real\Potato Early Blight\Eblight (377).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.25,False,Early Blight,Late Blight,0.9325,False
+Late blight (15).jpg,data/testing_data_real\Potato Late Blight\Late blight (15).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.22,False,Late Blight,Early Blight,0.9322,False
+Eblight (447).JPG,data/testing_data_real\Potato Early Blight\Eblight (447).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.19,False,Early Blight,Late Blight,0.9319,False
+Eblight (272).JPG,data/testing_data_real\Potato Early Blight\Eblight (272).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.17,False,Early Blight,Late Blight,0.9317,False
+Eblight (424).JPG,data/testing_data_real\Potato Early Blight\Eblight (424).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,93.17,False,Early Blight,Late Blight,0.9317,False
+Lateblight (1405).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1405).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.11,False,Late Blight,Early Blight,0.9311,False
+Lateblight (125).JPG,data/testing_data_real\Potato Late Blight\Lateblight (125).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.11,False,Late Blight,Early Blight,0.9311,False
+LateBlight (367).JPG,data/testing_data_real\Potato Late Blight\LateBlight (367).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.02,False,Late Blight,Early Blight,0.9301999999999999,False
+LateBlight (704).JPG,data/testing_data_real\Potato Late Blight\LateBlight (704).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,93.0,False,Late Blight,Early Blight,0.93,False
+LateBlight (1298).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1298).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,92.93,False,Late Blight,Early Blight,0.9293,False
+LateBlight (17).JPG,data/testing_data_real\Potato Late Blight\LateBlight (17).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,92.93,False,Late Blight,Early Blight,0.9293,False
+Eblight (400).JPG,data/testing_data_real\Potato Early Blight\Eblight (400).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.92,False,Early Blight,Late Blight,0.9292,False
+Eblight (304).JPG,data/testing_data_real\Potato Early Blight\Eblight (304).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.9,False,Early Blight,Late Blight,0.929,False
+Eblight (6).jpg,data/testing_data_real\Potato Early Blight\Eblight (6).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.89,False,Early Blight,Late Blight,0.9289000000000001,False
+LateBlight (206).JPG,data/testing_data_real\Potato Late Blight\LateBlight (206).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,92.86,False,Late Blight,Healthy,0.9286,False
+Eblight (612).JPG,data/testing_data_real\Potato Early Blight\Eblight (612).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,92.85,False,Early Blight,Healthy,0.9285,False
+LateBlight (1094).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1094).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,92.82,False,Late Blight,Early Blight,0.9281999999999999,False
+LateBlight (1207).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1207).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,92.8,False,Late Blight,Early Blight,0.9279999999999999,False
+LateBlight (375).JPG,data/testing_data_real\Potato Late Blight\LateBlight (375).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,92.78,False,Late Blight,Early Blight,0.9278,False
+Eblight (585).JPG,data/testing_data_real\Potato Early Blight\Eblight (585).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.64,False,Early Blight,Late Blight,0.9264,False
+Eblight (226).jpg,data/testing_data_real\Potato Early Blight\Eblight (226).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.62,False,Early Blight,Late Blight,0.9262,False
+IMG_20190711_113824.jpg,data/testing_data_real\Potato Early Blight\IMG_20190711_113824.jpg,Potato Early Blight,Potato___Early_blight,Pink Rot,92.5,False,Early Blight,Pink Rot,0.925,False
+LateBlight (571).JPG,data/testing_data_real\Potato Late Blight\LateBlight (571).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,92.38,False,Late Blight,Early Blight,0.9238,False
+Eblight (100).jpg,data/testing_data_real\Potato Early Blight\Eblight (100).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.17,False,Early Blight,Late Blight,0.9217,False
+Eblight (407).JPG,data/testing_data_real\Potato Early Blight\Eblight (407).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.11,False,Early Blight,Late Blight,0.9211,False
+Eblight (258).JPG,data/testing_data_real\Potato Early Blight\Eblight (258).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,92.03,False,Early Blight,Late Blight,0.9203,False
+LateBlight (688).JPG,data/testing_data_real\Potato Late Blight\LateBlight (688).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,91.97,False,Late Blight,Healthy,0.9197,False
+LateBlight (337).JPG,data/testing_data_real\Potato Late Blight\LateBlight (337).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,91.97,False,Late Blight,Healthy,0.9197,False
+LateBlight (1312).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1312).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.94,False,Late Blight,Early Blight,0.9194,False
+LateBlight (31).JPG,data/testing_data_real\Potato Late Blight\LateBlight (31).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.94,False,Late Blight,Early Blight,0.9194,False
+S Late blight (40).JPG,data/testing_data_real\Potato Late Blight\S Late blight (40).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.94,False,Late Blight,Early Blight,0.9194,False
+Eblight (514).JPG,data/testing_data_real\Potato Early Blight\Eblight (514).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.91,False,Early Blight,Late Blight,0.9190999999999999,False
+Eblight (136).jpg,data/testing_data_real\Potato Early Blight\Eblight (136).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.91,False,Early Blight,Late Blight,0.9190999999999999,False
+Eblight (212).jpg,data/testing_data_real\Potato Early Blight\Eblight (212).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.81,False,Early Blight,Late Blight,0.9181,False
+Eblight (705).JPG,data/testing_data_real\Potato Early Blight\Eblight (705).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.73,False,Early Blight,Late Blight,0.9173,False
+LateBlight (23).JPG,data/testing_data_real\Potato Late Blight\LateBlight (23).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.72,False,Late Blight,Early Blight,0.9172,False
+LateBlight (1304).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1304).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.72,False,Late Blight,Early Blight,0.9172,False
+LateBlight (351).JPG,data/testing_data_real\Potato Late Blight\LateBlight (351).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.63,False,Late Blight,Early Blight,0.9163,False
+LateBlight (1469).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1469).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.56,False,Late Blight,Early Blight,0.9156,False
+LateBlight (189).JPG,data/testing_data_real\Potato Late Blight\LateBlight (189).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.56,False,Late Blight,Early Blight,0.9156,False
+LateBlight (842).JPG,data/testing_data_real\Potato Late Blight\LateBlight (842).JPG,Potato Late Blight,Potato___Late_blight,Dry Rot,91.53,False,Late Blight,Dry Rot,0.9153,False
+LateBlight (1079).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1079).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.35,False,Late Blight,Early Blight,0.9135,False
+Eblight (445).JPG,data/testing_data_real\Potato Early Blight\Eblight (445).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.32,False,Early Blight,Late Blight,0.9131999999999999,False
+Eblight (223).jpg,data/testing_data_real\Potato Early Blight\Eblight (223).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.28,False,Early Blight,Late Blight,0.9128000000000001,False
+Eblight (318).JPG,data/testing_data_real\Potato Early Blight\Eblight (318).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.27,False,Early Blight,Late Blight,0.9127,False
+Late blight (55).jpg,data/testing_data_real\Potato Late Blight\Late blight (55).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.27,False,Late Blight,Early Blight,0.9127,False
+LateBlight (355).JPG,data/testing_data_real\Potato Late Blight\LateBlight (355).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,91.12,False,Late Blight,Healthy,0.9112,False
+Eblight (487).JPG,data/testing_data_real\Potato Early Blight\Eblight (487).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.11,False,Early Blight,Late Blight,0.9111,False
+Eblight (279).JPG,data/testing_data_real\Potato Early Blight\Eblight (279).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.1,False,Early Blight,Late Blight,0.9109999999999999,False
+Eblight (570).JPG,data/testing_data_real\Potato Early Blight\Eblight (570).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.04,False,Early Blight,Late Blight,0.9104000000000001,False
+LateBlight (27).JPG,data/testing_data_real\Potato Late Blight\LateBlight (27).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.03,False,Late Blight,Early Blight,0.9103,False
+LateBlight (1308).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1308).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,91.03,False,Late Blight,Early Blight,0.9103,False
+Eblight (121).jpg,data/testing_data_real\Potato Early Blight\Eblight (121).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,91.02,False,Early Blight,Late Blight,0.9102,False
+Eblight (386).JPG,data/testing_data_real\Potato Early Blight\Eblight (386).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.99,False,Early Blight,Late Blight,0.9098999999999999,False
+IMG_3363.JPG,data/testing_data_real\Potato Early Blight\IMG_3363.JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,90.97,False,Early Blight,Healthy,0.9097,False
+Eblight (334).JPG,data/testing_data_real\Potato Early Blight\Eblight (334).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.95,False,Early Blight,Late Blight,0.9095,False
+LateBlight (698).JPG,data/testing_data_real\Potato Late Blight\LateBlight (698).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.94,False,Late Blight,Early Blight,0.9094,False
+Eblight (174).jpg,data/testing_data_real\Potato Early Blight\Eblight (174).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.92,False,Early Blight,Late Blight,0.9092,False
+Eblight (357).JPG,data/testing_data_real\Potato Early Blight\Eblight (357).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.87,False,Early Blight,Late Blight,0.9087000000000001,False
+Eblight (176).jpg,data/testing_data_real\Potato Early Blight\Eblight (176).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.83,False,Early Blight,Late Blight,0.9083,False
+LateBlight (1131).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1131).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.65,False,Late Blight,Early Blight,0.9065000000000001,False
+Late blight (5).jpg,data/testing_data_real\Potato Late Blight\Late blight (5).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.6,False,Late Blight,Early Blight,0.9059999999999999,False
+LateBlight (719).JPG,data/testing_data_real\Potato Late Blight\LateBlight (719).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.54,False,Late Blight,Early Blight,0.9054000000000001,False
+Eblight (24).jpg,data/testing_data_real\Potato Early Blight\Eblight (24).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.51,False,Early Blight,Late Blight,0.9051,False
+Eblight (180).jpg,data/testing_data_real\Potato Early Blight\Eblight (180).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.45,False,Early Blight,Late Blight,0.9045000000000001,False
+LateBlight (1097).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1097).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.44,False,Late Blight,Early Blight,0.9044,False
+Eblight (36).jpg,data/testing_data_real\Potato Early Blight\Eblight (36).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.35,False,Early Blight,Late Blight,0.9035,False
+LateBlight (1063).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1063).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.29,False,Late Blight,Early Blight,0.9029,False
+LateBlight (729).JPG,data/testing_data_real\Potato Late Blight\LateBlight (729).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.25,False,Late Blight,Early Blight,0.9025,False
+LateBlight (558).JPG,data/testing_data_real\Potato Late Blight\LateBlight (558).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,90.25,False,Late Blight,Early Blight,0.9025,False
+Eblight (195).jpg,data/testing_data_real\Potato Early Blight\Eblight (195).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.21,False,Early Blight,Late Blight,0.9020999999999999,False
+Eblight (506).JPG,data/testing_data_real\Potato Early Blight\Eblight (506).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,90.14,False,Early Blight,Late Blight,0.9014,False
+Eblight (339).JPG,data/testing_data_real\Potato Early Blight\Eblight (339).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.94,False,Early Blight,Late Blight,0.8994,False
+HealthyLeaves (28).JPG,data/testing_data_real\Potato Healthy Leaves\HealthyLeaves (28).JPG,Potato Healthy Leaves,Potato___healthy,Potato___Late_blight,89.92,False,Healthy,Late Blight,0.8992,False
+Eblight (451).JPG,data/testing_data_real\Potato Early Blight\Eblight (451).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.89,False,Early Blight,Late Blight,0.8989,False
+Eblight (508).JPG,data/testing_data_real\Potato Early Blight\Eblight (508).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.89,False,Early Blight,Late Blight,0.8989,False
+initial LB (33).jpg,data/testing_data_real\Potato Initital Late Blight\initial LB (33).jpg,Potato Initital Late Blight,Potato___Late_blight,Potato___Early_blight,89.86,False,Late Blight,Early Blight,0.8986,False
+Lateblight (1439).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1439).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.84,False,Late Blight,Early Blight,0.8984000000000001,False
+Lateblight (159).JPG,data/testing_data_real\Potato Late Blight\Lateblight (159).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.84,False,Late Blight,Early Blight,0.8984000000000001,False
+Eblight (340).JPG,data/testing_data_real\Potato Early Blight\Eblight (340).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.77,False,Early Blight,Late Blight,0.8976999999999999,False
+A late blight (62).jpg,data/testing_data_real\Potato Late Blight\A late blight (62).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.71,False,Late Blight,Early Blight,0.8970999999999999,False
+LateBlight (1165).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1165).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.7,False,Late Blight,Early Blight,0.897,False
+Eblight (529).JPG,data/testing_data_real\Potato Early Blight\Eblight (529).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.63,False,Early Blight,Late Blight,0.8963,False
+LateBlight (1133).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1133).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.61,False,Late Blight,Early Blight,0.8961,False
+LateBlight (866).JPG,data/testing_data_real\Potato Late Blight\LateBlight (866).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.57,False,Late Blight,Early Blight,0.8956999999999999,False
+LateBlight (1021).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1021).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,89.5,False,Late Blight,Healthy,0.895,False
+Eblight (239).jpg,data/testing_data_real\Potato Early Blight\Eblight (239).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.26,False,Early Blight,Late Blight,0.8926000000000001,False
+Late blight (29).jpg,data/testing_data_real\Potato Late Blight\Late blight (29).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.1,False,Late Blight,Early Blight,0.8909999999999999,False
+Eblight (401).JPG,data/testing_data_real\Potato Early Blight\Eblight (401).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.08,False,Early Blight,Late Blight,0.8908,False
+Eblight (164).jpg,data/testing_data_real\Potato Early Blight\Eblight (164).jpg,Potato Early Blight,Potato___Early_blight,Pink Rot,89.08,False,Early Blight,Pink Rot,0.8908,False
+Eblight (350).JPG,data/testing_data_real\Potato Early Blight\Eblight (350).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,89.07,False,Early Blight,Late Blight,0.8906999999999999,False
+S Late blight (16).JPG,data/testing_data_real\Potato Late Blight\S Late blight (16).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,89.06,False,Late Blight,Early Blight,0.8906000000000001,False
+Eblight (686).JPG,data/testing_data_real\Potato Early Blight\Eblight (686).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,88.95,False,Early Blight,Late Blight,0.8895000000000001,False
+Eblight (427).JPG,data/testing_data_real\Potato Early Blight\Eblight (427).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,88.93,False,Early Blight,Late Blight,0.8893000000000001,False
+LateBlight (1037).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1037).JPG,Potato Late Blight,Potato___Late_blight,Dry Rot,88.84,False,Late Blight,Dry Rot,0.8884000000000001,False
+Eblight (393).JPG,data/testing_data_real\Potato Early Blight\Eblight (393).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,88.82,False,Early Blight,Late Blight,0.8881999999999999,False
+LateBlight (433).JPG,data/testing_data_real\Potato Late Blight\LateBlight (433).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,88.81,False,Late Blight,Early Blight,0.8881,False
+LateBlight (1225).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1225).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,88.69,False,Late Blight,Healthy,0.8869,False
+LateBlight (1154).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1154).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,88.63,False,Late Blight,Early Blight,0.8863,False
+Eblight (576).JPG,data/testing_data_real\Potato Early Blight\Eblight (576).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,88.47,False,Early Blight,Late Blight,0.8847,False
+Eblight (207).jpg,data/testing_data_real\Potato Early Blight\Eblight (207).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,88.38,False,Early Blight,Late Blight,0.8837999999999999,False
+LateBlight (363).JPG,data/testing_data_real\Potato Late Blight\LateBlight (363).JPG,Potato Late Blight,Potato___Late_blight,Dry Rot,88.22,False,Late Blight,Dry Rot,0.8822,False
+Late blight (36).jpg,data/testing_data_real\Potato Late Blight\Late blight (36).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,88.12,False,Late Blight,Early Blight,0.8812000000000001,False
+Eblight (131).jpg,data/testing_data_real\Potato Early Blight\Eblight (131).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,88.03,False,Early Blight,Late Blight,0.8803,False
+LateBlight (666).JPG,data/testing_data_real\Potato Late Blight\LateBlight (666).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,88.02,False,Late Blight,Early Blight,0.8802,False
+LateBlight (315).JPG,data/testing_data_real\Potato Late Blight\LateBlight (315).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,88.02,False,Late Blight,Early Blight,0.8802,False
+Eblight (8).jpg,data/testing_data_real\Potato Early Blight\Eblight (8).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,87.76,False,Early Blight,Late Blight,0.8776,False
+LateBlight (697).JPG,data/testing_data_real\Potato Late Blight\LateBlight (697).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.68,False,Late Blight,Early Blight,0.8768,False
+Eblight (654).JPG,data/testing_data_real\Potato Early Blight\Eblight (654).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,87.68,False,Early Blight,Late Blight,0.8768,False
+Eblight (253).JPG,data/testing_data_real\Potato Early Blight\Eblight (253).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,87.58,False,Early Blight,Late Blight,0.8758,False
+LateBlight (1077).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1077).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.57,False,Late Blight,Early Blight,0.8756999999999999,False
+LateBlight (1170).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1170).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.43,False,Late Blight,Early Blight,0.8743000000000001,False
+LateBlight (1286).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1286).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.41,False,Late Blight,Early Blight,0.8741,False
+LateBlight (5).JPG,data/testing_data_real\Potato Late Blight\LateBlight (5).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.41,False,Late Blight,Early Blight,0.8741,False
+Eblight (571).JPG,data/testing_data_real\Potato Early Blight\Eblight (571).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,87.27,False,Early Blight,Late Blight,0.8726999999999999,False
+Eblight (525).JPG,data/testing_data_real\Potato Early Blight\Eblight (525).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,87.2,False,Early Blight,Late Blight,0.872,False
+Lateblight (100).JPG,data/testing_data_real\Potato Late Blight\Lateblight (100).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.13,False,Late Blight,Early Blight,0.8713,False
+Lateblight (1380).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1380).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,87.13,False,Late Blight,Early Blight,0.8713,False
+Eblight (392).JPG,data/testing_data_real\Potato Early Blight\Eblight (392).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.98,False,Early Blight,Late Blight,0.8698,False
+Eblight (27).jpg,data/testing_data_real\Potato Early Blight\Eblight (27).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.91,False,Early Blight,Late Blight,0.8691,False
+S Late blight (77).JPG,data/testing_data_real\Potato Late Blight\S Late blight (77).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,86.83,False,Late Blight,Healthy,0.8683,False
+Lateblight (1359).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1359).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.8,False,Late Blight,Early Blight,0.868,False
+Lateblight (79).JPG,data/testing_data_real\Potato Late Blight\Lateblight (79).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.8,False,Late Blight,Early Blight,0.868,False
+M Late blight (15).jpg,data/testing_data_real\Potato Late Blight\M Late blight (15).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.65,False,Late Blight,Early Blight,0.8665,False
+Eblight (337).JPG,data/testing_data_real\Potato Early Blight\Eblight (337).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.6,False,Early Blight,Late Blight,0.866,False
+LateBlight (416).JPG,data/testing_data_real\Potato Late Blight\LateBlight (416).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,86.54,False,Late Blight,Healthy,0.8654000000000001,False
+IMG_3438.JPG,data/testing_data_real\Potato Early Blight\IMG_3438.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.43,False,Early Blight,Late Blight,0.8643000000000001,False
+IMG_3450.JPG,data/testing_data_real\Potato Early Blight\IMG_3450.JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.38,False,Early Blight,Late Blight,0.8637999999999999,False
+LateBlight (1209).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1209).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.36,False,Late Blight,Early Blight,0.8636,False
+Eblight (399).JPG,data/testing_data_real\Potato Early Blight\Eblight (399).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.26,False,Early Blight,Late Blight,0.8626,False
+LateBlight (949).JPG,data/testing_data_real\Potato Late Blight\LateBlight (949).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,86.25,False,Late Blight,Healthy,0.8625,False
+Eblight (557).JPG,data/testing_data_real\Potato Early Blight\Eblight (557).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,86.22,False,Early Blight,Late Blight,0.8622,False
+LateBlight (1178).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1178).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.18,False,Late Blight,Early Blight,0.8618000000000001,False
+LateBlight (8).JPG,data/testing_data_real\Potato Late Blight\LateBlight (8).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.15,False,Late Blight,Early Blight,0.8615,False
+LateBlight (1289).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1289).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.15,False,Late Blight,Early Blight,0.8615,False
+LateBlight (28).JPG,data/testing_data_real\Potato Late Blight\LateBlight (28).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.14,False,Late Blight,Early Blight,0.8614,False
+LateBlight (1309).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1309).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.14,False,Late Blight,Early Blight,0.8614,False
+LateBlight (1205).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1205).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,86.05,False,Late Blight,Early Blight,0.8604999999999999,False
+LateBlight (388).JPG,data/testing_data_real\Potato Late Blight\LateBlight (388).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.93,False,Late Blight,Early Blight,0.8593000000000001,False
+Eblight (172).jpg,data/testing_data_real\Potato Early Blight\Eblight (172).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.92,False,Early Blight,Late Blight,0.8592,False
+initial LB (30).jpg,data/testing_data_real\Potato Initital Late Blight\initial LB (30).jpg,Potato Initital Late Blight,Potato___Late_blight,Potato___healthy,85.92,False,Late Blight,Healthy,0.8592,False
+Eblight (236).jpg,data/testing_data_real\Potato Early Blight\Eblight (236).jpg,Potato Early Blight,Potato___Early_blight,Potato___healthy,85.9,False,Early Blight,Healthy,0.8590000000000001,False
+LateBlight (182).JPG,data/testing_data_real\Potato Late Blight\LateBlight (182).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.88,False,Late Blight,Early Blight,0.8588,False
+LateBlight (1462).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1462).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.88,False,Late Blight,Early Blight,0.8588,False
+Eblight (383).JPG,data/testing_data_real\Potato Early Blight\Eblight (383).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.87,False,Early Blight,Late Blight,0.8587,False
+LateBlight (1303).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1303).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.82,False,Late Blight,Early Blight,0.8582,False
+LateBlight (22).JPG,data/testing_data_real\Potato Late Blight\LateBlight (22).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.82,False,Late Blight,Early Blight,0.8582,False
+LateBlight (799).JPG,data/testing_data_real\Potato Late Blight\LateBlight (799).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.77,False,Late Blight,Early Blight,0.8576999999999999,False
+LateBlight (1020).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1020).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,85.66,False,Late Blight,Healthy,0.8565999999999999,False
+Lateblight (92).JPG,data/testing_data_real\Potato Late Blight\Lateblight (92).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.63,False,Late Blight,Early Blight,0.8563,False
+Lateblight (1372).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1372).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.63,False,Late Blight,Early Blight,0.8563,False
+Lateblight (118).JPG,data/testing_data_real\Potato Late Blight\Lateblight (118).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.6,False,Late Blight,Early Blight,0.856,False
+Lateblight (1398).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1398).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.6,False,Late Blight,Early Blight,0.856,False
+Eblight (468).JPG,data/testing_data_real\Potato Early Blight\Eblight (468).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.58,False,Early Blight,Late Blight,0.8558,False
+Late blight (18).jpg,data/testing_data_real\Potato Late Blight\Late blight (18).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.51,False,Late Blight,Early Blight,0.8551000000000001,False
+Eblight (550).JPG,data/testing_data_real\Potato Early Blight\Eblight (550).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.43,False,Early Blight,Late Blight,0.8543000000000001,False
+S Late blight (25).JPG,data/testing_data_real\Potato Late Blight\S Late blight (25).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.37,False,Late Blight,Early Blight,0.8537,False
+Eblight (298).JPG,data/testing_data_real\Potato Early Blight\Eblight (298).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.34,False,Early Blight,Late Blight,0.8534,False
+LateBlight (566).JPG,data/testing_data_real\Potato Late Blight\LateBlight (566).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,85.32,False,Late Blight,Healthy,0.8532,False
+LateBlight (895).JPG,data/testing_data_real\Potato Late Blight\LateBlight (895).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.29,False,Late Blight,Early Blight,0.8529000000000001,False
+Eblight (502).JPG,data/testing_data_real\Potato Early Blight\Eblight (502).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.18,False,Early Blight,Late Blight,0.8518000000000001,False
+S Late blight (120).JPG,data/testing_data_real\Potato Late Blight\S Late blight (120).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,85.11,False,Late Blight,Early Blight,0.8511,False
+Eblight (453).JPG,data/testing_data_real\Potato Early Blight\Eblight (453).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,85.07,False,Early Blight,Late Blight,0.8506999999999999,False
+Eblight (359).JPG,data/testing_data_real\Potato Early Blight\Eblight (359).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,85.06,False,Early Blight,Healthy,0.8506,False
+Eblight (250).jpg,data/testing_data_real\Potato Early Blight\Eblight (250).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,84.79,False,Early Blight,Late Blight,0.8479000000000001,False
+Eblight (395).JPG,data/testing_data_real\Potato Early Blight\Eblight (395).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,84.66,False,Early Blight,Late Blight,0.8466,False
+LateBlight (1048).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1048).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,84.57,False,Late Blight,Early Blight,0.8456999999999999,False
+Eblight (524).JPG,data/testing_data_real\Potato Early Blight\Eblight (524).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,84.51,False,Early Blight,Healthy,0.8451000000000001,False
+Eblight (559).JPG,data/testing_data_real\Potato Early Blight\Eblight (559).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,84.49,False,Early Blight,Healthy,0.8449,False
+LateBlight (430).JPG,data/testing_data_real\Potato Late Blight\LateBlight (430).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,83.99,False,Late Blight,Healthy,0.8399,False
+LateBlight (951).JPG,data/testing_data_real\Potato Late Blight\LateBlight (951).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,83.97,False,Late Blight,Early Blight,0.8397,False
+Eblight (602).JPG,data/testing_data_real\Potato Early Blight\Eblight (602).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,83.96,False,Early Blight,Late Blight,0.8395999999999999,False
+LateBlight (415).JPG,data/testing_data_real\Potato Late Blight\LateBlight (415).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,83.94,False,Late Blight,Healthy,0.8393999999999999,False
+Eblight (358).JPG,data/testing_data_real\Potato Early Blight\Eblight (358).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,83.72,False,Early Blight,Late Blight,0.8371999999999999,False
+Eblight (245).jpg,data/testing_data_real\Potato Early Blight\Eblight (245).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,83.61,False,Early Blight,Late Blight,0.8361,False
+LateBlight (969).JPG,data/testing_data_real\Potato Late Blight\LateBlight (969).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,83.58,False,Late Blight,Early Blight,0.8358,False
+Lateblight (94).JPG,data/testing_data_real\Potato Late Blight\Lateblight (94).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,83.55,False,Late Blight,Early Blight,0.8355,False
+Lateblight (1374).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1374).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,83.55,False,Late Blight,Early Blight,0.8355,False
+Eblight (345).JPG,data/testing_data_real\Potato Early Blight\Eblight (345).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,83.18,False,Early Blight,Healthy,0.8318000000000001,False
+Eblight (548).JPG,data/testing_data_real\Potato Early Blight\Eblight (548).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,83.01,False,Early Blight,Late Blight,0.8301000000000001,False
+Eblight (183).jpg,data/testing_data_real\Potato Early Blight\Eblight (183).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,82.84,False,Early Blight,Late Blight,0.8284,False
+LateBlight (1252).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1252).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.63,False,Late Blight,Early Blight,0.8262999999999999,False
+Eblight (56).jpg,data/testing_data_real\Potato Early Blight\Eblight (56).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,82.61,False,Early Blight,Late Blight,0.8261,False
+Eblight (25).jpg,data/testing_data_real\Potato Early Blight\Eblight (25).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,82.53,False,Early Blight,Late Blight,0.8253,False
+LateBlight (11).JPG,data/testing_data_real\Potato Late Blight\LateBlight (11).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.43,False,Late Blight,Early Blight,0.8243,False
+LateBlight (1292).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1292).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.43,False,Late Blight,Early Blight,0.8243,False
+LateBlight (205).JPG,data/testing_data_real\Potato Late Blight\LateBlight (205).JPG,Potato Late Blight,Potato___Late_blight,Dry Rot,82.4,False,Late Blight,Dry Rot,0.8240000000000001,False
+LateBlight (225).JPG,data/testing_data_real\Potato Late Blight\LateBlight (225).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.22,False,Late Blight,Early Blight,0.8222,False
+LateBlight (576).JPG,data/testing_data_real\Potato Late Blight\LateBlight (576).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.22,False,Late Blight,Early Blight,0.8222,False
+Late blight (37).jpg,data/testing_data_real\Potato Late Blight\Late blight (37).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.19,False,Late Blight,Early Blight,0.8219,False
+LateBlight (997).JPG,data/testing_data_real\Potato Late Blight\LateBlight (997).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,82.14,False,Late Blight,Healthy,0.8214,False
+LateBlight (1183).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1183).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.12,False,Late Blight,Early Blight,0.8212,False
+LateBlight (1315).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1315).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.06,False,Late Blight,Early Blight,0.8206,False
+LateBlight (34).JPG,data/testing_data_real\Potato Late Blight\LateBlight (34).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.06,False,Late Blight,Early Blight,0.8206,False
+Lateblight (1328).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1328).JPG,Potato Late Blight,Potato___Late_blight,Dry Rot,82.04,False,Late Blight,Dry Rot,0.8204,False
+Lateblight (47).JPG,data/testing_data_real\Potato Late Blight\Lateblight (47).JPG,Potato Late Blight,Potato___Late_blight,Dry Rot,82.04,False,Late Blight,Dry Rot,0.8204,False
+LateBlight (1124).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1124).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,82.01,False,Late Blight,Early Blight,0.8201,False
+Eblight (147).jpg,data/testing_data_real\Potato Early Blight\Eblight (147).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.99,False,Early Blight,Late Blight,0.8199,False
+Eblight (80).jpg,data/testing_data_real\Potato Early Blight\Eblight (80).jpg,Potato Early Blight,Potato___Early_blight,Potato___healthy,81.99,False,Early Blight,Healthy,0.8199,False
+Eblight (296).JPG,data/testing_data_real\Potato Early Blight\Eblight (296).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.89,False,Early Blight,Late Blight,0.8189,False
+Eblight (625).JPG,data/testing_data_real\Potato Early Blight\Eblight (625).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.7,False,Early Blight,Late Blight,0.8170000000000001,False
+Lateblight (1382).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1382).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,81.67,False,Late Blight,Early Blight,0.8167,False
+Lateblight (102).JPG,data/testing_data_real\Potato Late Blight\Lateblight (102).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,81.67,False,Late Blight,Early Blight,0.8167,False
+Eblight (45).jpg,data/testing_data_real\Potato Early Blight\Eblight (45).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.65,False,Early Blight,Late Blight,0.8165,False
+Eblight (196).jpg,data/testing_data_real\Potato Early Blight\Eblight (196).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.63,False,Early Blight,Late Blight,0.8162999999999999,False
+Eblight (580).JPG,data/testing_data_real\Potato Early Blight\Eblight (580).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.56,False,Early Blight,Late Blight,0.8156,False
+LateBlight (394).JPG,data/testing_data_real\Potato Late Blight\LateBlight (394).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,81.49,False,Late Blight,Early Blight,0.8149,False
+Eblight (561).JPG,data/testing_data_real\Potato Early Blight\Eblight (561).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.49,False,Early Blight,Late Blight,0.8149,False
+Eblight (449).JPG,data/testing_data_real\Potato Early Blight\Eblight (449).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.47,False,Early Blight,Late Blight,0.8147,False
+Eblight (137).jpg,data/testing_data_real\Potato Early Blight\Eblight (137).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,81.46,False,Early Blight,Late Blight,0.8146,False
+Eblight (567).JPG,data/testing_data_real\Potato Early Blight\Eblight (567).JPG,Potato Early Blight,Potato___Early_blight,Potato___healthy,81.44,False,Early Blight,Healthy,0.8144,False
+LateBlight (1464).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1464).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,81.21,False,Late Blight,Early Blight,0.8120999999999999,False
+LateBlight (184).JPG,data/testing_data_real\Potato Late Blight\LateBlight (184).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,81.21,False,Late Blight,Early Blight,0.8120999999999999,False
+LateBlight (427).JPG,data/testing_data_real\Potato Late Blight\LateBlight (427).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,81.15,False,Late Blight,Early Blight,0.8115000000000001,False
+Eblight (209).jpg,data/testing_data_real\Potato Early Blight\Eblight (209).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,80.9,False,Early Blight,Late Blight,0.809,False
+LateBlight (1463).JPG,data/testing_data_real\Potato Late Blight\LateBlight (1463).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.88,False,Late Blight,Early Blight,0.8088,False
+LateBlight (183).JPG,data/testing_data_real\Potato Late Blight\LateBlight (183).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.88,False,Late Blight,Early Blight,0.8088,False
+Eblight (404).JPG,data/testing_data_real\Potato Early Blight\Eblight (404).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,80.85,False,Early Blight,Late Blight,0.8085,False
+LateBlight (530).JPG,data/testing_data_real\Potato Late Blight\LateBlight (530).JPG,Potato Late Blight,Potato___Late_blight,Potato___healthy,80.8,False,Late Blight,Healthy,0.8079999999999999,False
+Eblight (224).jpg,data/testing_data_real\Potato Early Blight\Eblight (224).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,80.76,False,Early Blight,Late Blight,0.8076000000000001,False
+Lateblight (1428).JPG,data/testing_data_real\Potato Late Blight\Lateblight (1428).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.4,False,Late Blight,Early Blight,0.804,False
+Lateblight (148).JPG,data/testing_data_real\Potato Late Blight\Lateblight (148).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.4,False,Late Blight,Early Blight,0.804,False
+Eblight (189).jpg,data/testing_data_real\Potato Early Blight\Eblight (189).jpg,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,80.4,False,Early Blight,Late Blight,0.804,False
+LateBlight (327).JPG,data/testing_data_real\Potato Late Blight\LateBlight (327).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.22,False,Late Blight,Early Blight,0.8022,False
+LateBlight (678).JPG,data/testing_data_real\Potato Late Blight\LateBlight (678).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.22,False,Late Blight,Early Blight,0.8022,False
+A late blight (25).jpg,data/testing_data_real\Potato Late Blight\A late blight (25).jpg,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.21,False,Late Blight,Early Blight,0.8020999999999999,False
+S Late blight (116).JPG,data/testing_data_real\Potato Late Blight\S Late blight (116).JPG,Potato Late Blight,Potato___Late_blight,Potato___Early_blight,80.06,False,Late Blight,Early Blight,0.8006,False
+Eblight (348).JPG,data/testing_data_real\Potato Early Blight\Eblight (348).JPG,Potato Early Blight,Potato___Early_blight,Potato___Late_blight,80.0,False,Early Blight,Late Blight,0.8,False

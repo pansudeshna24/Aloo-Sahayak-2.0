@@ -1,0 +1,30 @@
+{
+    "prediction": "Potato___Late_blight",
+    "confidence": 100.0,
+    "all_scores": {
+        "Black Scurf": 0.0,
+        "Blackleg": 0.0,
+        "Common Scab": 0.0,
+        "Dry Rot": 0.0,
+        "Pink Rot": 0.0,
+        "Potato___Early_blight": 0.0,
+        "Potato___Late_blight": 100.0,
+        "Potato___healthy": 0.0
+    },
+    "top_predictions": [
+        {
+            "disease": "Potato___Late_blight",
+            "confidence": 100.0
+        },
+        {
+            "disease": "Dry Rot",
+            "confidence": 0.0
+        },
+        {
+            "disease": "Blackleg",
+            "confidence": 0.0
+        }
+    ],
+    "model_name": "convnext_tiny",
+    "model_version": "baseline"
+}

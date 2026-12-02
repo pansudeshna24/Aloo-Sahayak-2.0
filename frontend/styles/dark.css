@@ -1,0 +1,525 @@
+/*
+=========================================================
+Aloo Sahayak 2.0
+Dark Theme
+=========================================================
+*/
+
+:root {
+    color-scheme: dark;
+
+    --background-primary: #0f172a;
+    --background-secondary: #111827;
+    --background-card: #1e293b;
+    --background-hover: #263449;
+
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+
+    --brand-primary: #22c55e;
+    --brand-primary-hover: #16a34a;
+    --brand-secondary: #38bdf8;
+
+    --border-color: #334155;
+    --input-background: #172033;
+
+    --success-color: #22c55e;
+    --warning-color: #f59e0b;
+    --error-color: #ef4444;
+    --info-color: #38bdf8;
+
+    --shadow-color: rgba(0, 0, 0, 0.35);
+}
+
+/* Main application */
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background-color: var(--background-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stHeader"] {
+    background-color: rgba(15, 23, 42, 0.88) !important;
+    backdrop-filter: blur(8px);
+}
+
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"] {
+    color: var(--text-primary) !important;
+}
+
+/* Text */
+h1, h2, h3, h4, h5, h6,
+p, label, li {
+    color: var(--text-primary) !important;
+}
+
+small,
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: var(--text-muted) !important;
+}
+
+a {
+    color: var(--brand-secondary) !important;
+}
+
+a:hover {
+    color: #7dd3fc !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: var(--background-secondary) !important;
+    border-right: 1px solid var(--border-color);
+}
+
+[data-testid="stSidebarContent"] {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: var(--border-color) !important;
+}
+
+/* Cards and containers */
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stForm"],
+[data-testid="stMetric"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 5px 18px var(--shadow-color);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stForm"] {
+    border-radius: 0.85rem !important;
+}
+
+.sidebar-user-card {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.navbar-title-container,
+.navbar-title,
+.navbar-subtitle {
+    color: var(--text-primary) !important;
+}
+
+.navbar-logo-fallback {
+    color: var(--brand-primary) !important;
+}
+
+/* Inputs */
+[data-baseweb="input"] > div,
+[data-baseweb="textarea"] > div,
+[data-baseweb="select"] > div {
+    background-color: var(--input-background) !important;
+    border-color: var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="input"] > div:focus-within,
+[data-baseweb="textarea"] > div:focus-within,
+[data-baseweb="select"] > div:focus-within {
+    border-color: var(--brand-primary) !important;
+    box-shadow: 0 0 0 1px var(--brand-primary);
+}
+
+input,
+textarea {
+    background-color: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    caret-color: var(--brand-primary);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 1;
+}
+
+/* Dropdowns and all BaseWeb popovers */
+[data-baseweb="select"],
+[data-baseweb="select"] input {
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+[role="listbox"] {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+[data-baseweb="popover"] * {
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="popover"] [style*="background"] {
+    background-color: var(--background-card) !important;
+}
+
+[role="option"] {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+}
+
+[role="option"]:hover,
+[role="option"][aria-selected="true"] {
+    background-color: var(--background-hover) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="select"] svg {
+    fill: var(--text-primary) !important;
+}
+
+[data-testid="stPopover"],
+[data-testid="stPopoverBody"] {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+[data-testid="stPopover"] button {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stFormSubmitButton > button,
+.stDownloadButton > button,
+.stLinkButton > a {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+    transition: background-color 0.2s ease, border-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover,
+.stDownloadButton > button:hover,
+.stLinkButton > a:hover {
+    background-color: var(--background-hover) !important;
+    border-color: var(--brand-primary) !important;
+    color: var(--text-primary) !important;
+    transform: translateY(-1px);
+}
+
+button[kind="primary"],
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"],
+[data-testid="stFormSubmitButton"] button {
+    background-color: var(--brand-primary) !important;
+    border-color: var(--brand-primary) !important;
+    color: #052e16 !important;
+    font-weight: 700 !important;
+}
+
+button[kind="primary"]:hover,
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+    background-color: var(--brand-primary-hover) !important;
+    border-color: var(--brand-primary-hover) !important;
+    color: #ffffff !important;
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* File uploader and camera */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: var(--input-background) !important;
+    border: 1px dashed var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: var(--brand-primary) !important;
+}
+
+[data-testid="stCameraInput"] {
+    background-color: var(--background-card) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Expanders and popovers */
+[data-testid="stExpander"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+[data-testid="stExpander"] summary,
+[data-testid="stPopoverBody"] * {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stExpander"] summary:hover {
+    color: var(--brand-primary) !important;
+}
+
+[data-testid="stPopoverBody"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: 0 8px 24px var(--shadow-color);
+}
+
+/* Tabs */
+[data-baseweb="tab-list"] {
+    border-bottom-color: var(--border-color) !important;
+}
+
+[data-baseweb="tab"] {
+    color: var(--text-secondary) !important;
+}
+
+[data-baseweb="tab"][aria-selected="true"] {
+    color: var(--brand-primary) !important;
+}
+
+[data-baseweb="tab-highlight"] {
+    background-color: var(--brand-primary) !important;
+}
+
+/* Radio, checkbox and toggle */
+[data-testid="stRadio"] label,
+[data-testid="stCheckbox"] label,
+[data-testid="stToggle"] label {
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="checkbox"] div[aria-checked="true"],
+button[role="switch"][aria-checked="true"] {
+    background-color: var(--brand-primary) !important;
+}
+
+button[role="switch"] {
+    border: 1px solid #64748b !important;
+}
+
+/* Progress and metrics */
+[data-testid="stProgress"] > div {
+    background-color: #263449 !important;
+}
+
+[data-testid="stProgress"] > div > div {
+    background-color: var(--brand-primary) !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary) !important;
+}
+
+/* Chat */
+[data-testid="stChatMessage"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 0.75rem;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stChatMessage"] * {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stChatInput"] {
+    background-color: var(--input-background) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Alerts and data */
+[data-testid="stAlert"] {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+[data-testid="stAlert"] * {
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stDataFrame"] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+hr {
+    border-color: var(--border-color) !important;
+}
+
+/* Authentication controls */
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea,
+[data-testid="stNumberInput"] input {
+    background-color: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+[data-testid="stTextInput"] button {
+    background-color: transparent !important;
+    color: var(--text-secondary) !important;
+}
+
+/* Scrollbars */
+* {
+    scrollbar-color: var(--border-color) var(--background-secondary);
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* =========================================================
+   FIX: STREAMLIT NOTIFICATIONS / TOASTS
+   Keep notification text readable in the dark theme.
+   ========================================================= */
+
+/* Streamlit toast notifications */
+[data-testid="stToast"],
+[data-testid="stToast"] > div,
+[data-testid="stToast"] [role="alert"],
+[data-testid="stNotification"],
+[data-testid="stAlert"] {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Ensure every nested notification element remains readable */
+[data-testid="stToast"] *,
+[data-testid="stNotification"] *,
+[data-testid="stAlert"] * {
+    color: var(--text-primary) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Notification icons and close controls */
+[data-testid="stToast"] button,
+[data-testid="stNotification"] button,
+[data-testid="stAlert"] button {
+    color: var(--text-primary) !important;
+    background-color: transparent !important;
+    border-color: transparent !important;
+}
+
+/* =========================================================
+   FIX: PROFILE / USER MENU DROPDOWN
+   Streamlit's toolbar user-menu button and its menu must not
+   become white-on-white or blend into the page background.
+   ========================================================= */
+
+/* Top-right toolbar and profile menu trigger */
+[data-testid="stToolbar"],
+[data-testid="stToolbar"] *,
+[data-testid="stUserMenu"],
+[data-testid="stUserMenu"] button,
+[data-testid="stUserMenu"] button *,
+button[aria-label*="user" i],
+button[aria-label*="profile" i],
+button[title*="user" i],
+button[title*="profile" i] {
+    color: var(--text-primary) !important;
+}
+
+/* Give the profile trigger a visible dark surface */
+[data-testid="stUserMenu"] button,
+button[aria-label*="user" i],
+button[aria-label*="profile" i],
+button[title*="user" i],
+button[title*="profile" i] {
+    background-color: var(--background-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 0.55rem !important;
+}
+
+/* Hover/focus state for the profile trigger */
+[data-testid="stUserMenu"] button:hover,
+button[aria-label*="user" i]:hover,
+button[aria-label*="profile" i]:hover,
+button[title*="user" i]:hover,
+button[title*="profile" i]:hover {
+    background-color: var(--background-hover) !important;
+    border-color: var(--brand-primary) !important;
+}
+
+/* Streamlit toolbar menu popover */
+[data-testid="stPopover"],
+[data-testid="stPopoverBody"],
+[data-testid="stPopoverBody"] > div,
+[data-testid="stMenu"],
+[role="menu"],
+[role="menu"] > div {
+    background-color: var(--background-card) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border-color) !important;
+}
+
+/* Menu labels and menu items */
+[data-testid="stPopoverBody"] *,
+[data-testid="stMenu"] *,
+[role="menu"] *,
+[role="menuitem"] {
+    color: var(--text-primary) !important;
+}
+
+/* Menu item hover and focus */
+[role="menuitem"]:hover,
+[role="menuitem"]:focus,
+[data-testid="stMenu"] [role="menuitem"]:hover,
+[data-testid="stPopoverBody"] button:hover {
+    background-color: var(--background-hover) !important;
+    color: var(--text-primary) !important;
+}
+
+/* Toolbar buttons should remain visible against the dark header */
+[data-testid="stToolbar"] button {
+    color: var(--text-primary) !important;
+    background-color: transparent !important;
+    border-color: var(--border-color) !important;
+}
+
+[data-testid="stToolbar"] button:hover {
+    background-color: var(--background-hover) !important;
+}

@@ -1,0 +1,35 @@
+{
+    "model_name": "convnext_tiny",
+    "checkpoint": "potato_convnext_tiny.pth",
+    "num_classes": 8,
+    "class_names": [
+        "Black Scurf",
+        "Blackleg",
+        "Common Scab",
+        "Dry Rot",
+        "Pink Rot",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy"
+    ],
+    "input_size": [
+        224,
+        224
+    ],
+    "color_mode": "RGB",
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "experiment": "convnext_baseline",
+    "best_val_macro_f1": null,
+    "epoch": null
+}

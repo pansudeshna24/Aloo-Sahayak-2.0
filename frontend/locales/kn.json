@@ -1,0 +1,171 @@
+{
+    "app": {
+        "name": "ಆಲೂ ಸಹಾಯಕ 2.0",
+        "subtitle": "AI ಆಧಾರಿತ ಆಲೂಗಡ್ಡೆ ರೋಗ ಮತ್ತು ಕೀಟ ನಿರ್ವಹಣೆ"
+    },
+
+    "navigation": {
+        "title": "ನ್ಯಾವಿಗೇಶನ್",
+        "home": "ಮುಖಪುಟ",
+        "image_analyzer": "ಚಿತ್ರ ವಿಶ್ಲೇಷಕ",
+        "disease_diagnosis": "ರೋಗ ನಿರ್ಣಯ",
+        "new_chat": "ಹೊಸ ಚಾಟ್",
+        "refresh": "ರಿಫ್ರೆಶ್",
+        "chat_history": "ಚಾಟ್ ಇತಿಹಾಸ",
+        "profile": "ಪ್ರೊಫೈಲ್",
+        "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+        "logout": "ಲಾಗ್ ಔಟ್"
+    },
+
+    "language": {
+        "title": "ಭಾಷೆ",
+        "form_language": "ಫಾರ್ಮ್ ಭಾಷೆ",
+        "answer_language": "ಉತ್ತರ ಭಾಷೆ",
+        "select_language": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+        "application_language": "ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆ"
+    },
+
+    "common": {
+        "continue": "ಮುಂದುವರಿಸಿ",
+        "back": "ಹಿಂದೆ",
+        "next": "ಮುಂದೆ",
+        "previous": "ಹಿಂದಿನ",
+        "submit": "ಸಲ್ಲಿಸಿ",
+        "confirm": "ದೃಢೀಕರಿಸಿ",
+        "cancel": "ರದ್ದುಮಾಡಿ",
+        "save": "ಉಳಿಸಿ",
+        "delete": "ಅಳಿಸಿ",
+        "edit": "ಸಂಪಾದಿಸಿ",
+        "close": "ಮುಚ್ಚಿ",
+        "yes": "ಹೌದು",
+        "no": "ಇಲ್ಲ",
+        "optional": "ಐಚ್ಛಿಕ",
+        "required": "ಅಗತ್ಯ",
+        "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+        "error": "ದೋಷ",
+        "success": "ಯಶಸ್ವಿ",
+        "select": "ಆಯ್ಕೆಮಾಡಿ"
+    },
+
+    "diagnosis": {
+        "title": "ರೋಗ ನಿರ್ಣಯ",
+        "subtitle": "ಸಂಭಾವ್ಯ ಆಲೂಗಡ್ಡೆ ರೋಗವನ್ನು ಗುರುತಿಸಲು ಮಾರ್ಗದರ್ಶಿತ ಹಂತಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.",
+
+        "progress": {
+            "title": "ರೋಗ ನಿರ್ಣಯ ಪ್ರಗತಿ",
+            "workflow_completed": "ಪ್ರಕ್ರಿಯೆ ಪೂರ್ಣಗೊಂಡಿದೆ",
+            "step": "ಹಂತ"
+        },
+
+        "steps": {
+            "crop_details": "ಬೆಳೆ ವಿವರಗಳು",
+            "image_observation": "ಚಿತ್ರ ಮತ್ತು ವೀಕ್ಷಣೆ",
+            "symptom_questions": "ರೋಗಲಕ್ಷಣ ಪ್ರಶ್ನೆಗಳು",
+            "review": "ಪರಿಶೀಲನೆ",
+            "analysis": "ವಿಶ್ಲೇಷಣೆ",
+            "diagnosis": "ರೋಗ ನಿರ್ಣಯ"
+        },
+
+        "crop_details": {
+            "title": "ಹಂತ 1: ಬೆಳೆ ವಿವರಗಳು",
+            "subtitle": "ಬೆಳೆ ಮತ್ತು ಹೊಲದ ವಿವರಗಳು ಐಚ್ಛಿಕವಾಗಿವೆ. ನೀವು ಈ ಹಂತವನ್ನು ಬಿಟ್ಟುಬಿಡಬಹುದು.",
+            "section_title": "ಬೆಳೆ ಮತ್ತು ಹೊಲದ ವಿವರಗಳು",
+
+            "potato_variety": "ಆಲೂಗಡ್ಡೆ ತಳಿ",
+            "select_variety": "ತಳಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+            "crop_age": "ಬೆಳೆಯ ವಯಸ್ಸು (ದಿನಗಳು)",
+
+            "farm_location": "ಹೊಲದ ಸ್ಥಳ",
+            "farm_location_placeholder": "ಗ್ರಾಮ, ಜಿಲ್ಲೆ ಮತ್ತು ರಾಜ್ಯ",
+
+            "affected_crop_part": "ಪೀಡಿತ ಬೆಳೆ ಭಾಗ",
+            "select_affected_part": "ಪೀಡಿತ ಭಾಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+            "date_symptoms_observed": "ರೋಗಲಕ್ಷಣ ಕಂಡುಬಂದ ದಿನಾಂಕ",
+
+            "soil_type": "ಮಣ್ಣಿನ ಪ್ರಕಾರ",
+            "select_soil_type": "ಮಣ್ಣಿನ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+            "irrigation_method": "ನೀರಾವರಿ ವಿಧಾನ",
+            "select_irrigation_method": "ನೀರಾವರಿ ವಿಧಾನವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+            "recent_weather_conditions": "ಇತ್ತೀಚಿನ ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿ",
+            "select_recent_weather": "ಹವಾಮಾನವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+
+            "visible_symptoms": "ಗೋಚರಿಸುವ ರೋಗಲಕ್ಷಣಗಳು",
+
+            "skip": "ಈ ಹಂತವನ್ನು ಬಿಟ್ಟುಬಿಡಿ",
+            "continue": "ಮುಂದುವರಿಸಿ"
+        },
+
+        "image_observation": {
+            "title": "ಹಂತ 2: ಚಿತ್ರ ಮತ್ತು ವೀಕ್ಷಣೆ",
+            "upload_image": "ಆಲೂಗಡ್ಡೆ ಸಸ್ಯದ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+            "observation": "ವೀಕ್ಷಣೆ",
+            "image_optional": "ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು ಐಚ್ಛಿಕವಾಗಿದೆ"
+        },
+
+        "symptoms": {
+            "title": "ಹಂತ 3: ರೋಗಲಕ್ಷಣ ಪ್ರಶ್ನೆಗಳು",
+            "answer_question": "ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಿ"
+        },
+
+        "review": {
+            "title": "ಹಂತ 4: ಪರಿಶೀಲನೆ",
+            "subtitle": "ರೋಗ ನಿರ್ಣಯ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಉತ್ತರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+            "confirm_diagnose": "ದೃಢೀಕರಿಸಿ ಮತ್ತು ರೋಗ ನಿರ್ಣಯ ಮಾಡಿ"
+        },
+
+        "analysis": {
+            "title": "ಹಂತ 5: ವಿಶ್ಲೇಷಣೆ",
+            "generating": "ನಿಮ್ಮ ಉತ್ತರಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತಿದೆ...",
+            "please_wait": "ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ..."
+        },
+
+        "result": {
+            "title": "ರೋಗ ನಿರ್ಣಯ ಫಲಿತಾಂಶ",
+            "possible_disease": "ಸಂಭಾವ್ಯ ರೋಗ",
+            "confidence": "ವಿಶ್ವಾಸ ಮಟ್ಟ",
+            "symptoms": "ಗುರುತಿಸಲಾದ ರೋಗಲಕ್ಷಣಗಳು",
+            "recommendations": "ಶಿಫಾರಸುಗಳು",
+            "treatment": "ಚಿಕಿತ್ಸೆ",
+            "prevention": "ತಡೆಗಟ್ಟುವಿಕೆ"
+        },
+
+        "errors": {
+            "unable_generate": "ರೋಗ ನಿರ್ಣಯವನ್ನು ರಚಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+            "answers_required": "ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಅಗತ್ಯ ಉತ್ತರಗಳನ್ನು ನೀಡಿ.",
+            "analysis_failed": "ರೋಗ ವಿಶ್ಲೇಷಣೆ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+        }
+    },
+
+    "chat": {
+        "title": "ಚಾಟ್",
+        "new_chat": "ಹೊಸ ಚಾಟ್",
+        "placeholder": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಯನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ...",
+        "send": "ಕಳುಹಿಸಿ",
+        "clear": "ಚಾಟ್ ತೆರವುಗೊಳಿಸಿ"
+    },
+
+    "image_analyzer": {
+        "title": "ಚಿತ್ರ ವಿಶ್ಲೇಷಕ",
+        "upload": "ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+        "analyze": "ಚಿತ್ರವನ್ನು ವಿಶ್ಲೇಷಿಸಿ",
+        "drag_drop": "ಚಿತ್ರವನ್ನು ಇಲ್ಲಿ ಎಳೆಯಿರಿ ಅಥವಾ ಬ್ರೌಸ್ ಮಾಡಿ"
+    },
+
+    "weather": {
+        "title": "ಹವಾಮಾನ",
+        "temperature": "ತಾಪಮಾನ",
+        "humidity": "ಆರ್ದ್ರತೆ",
+        "rainfall": "ಮಳೆ"
+    },
+
+    "keyboard": {
+        "title": "ವರ್ಚುವಲ್ ಕೀಬೋರ್ಡ್",
+        "clear": "ತೆರವುಗೊಳಿಸಿ",
+        "space": "ಸ್ಪೇಸ್",
+        "backspace": "ಹಿಂದೆ ಅಳಿಸಿ"
+    }
+}
